@@ -1,0 +1,779 @@
+[
+  {
+    "id": 1,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — ASPE 3290 / IAS 37",
+    "question": "Contingent Gain",
+    "answer": "A contingent gain is NEVER recognized — not even when it is likely. It is disclosed only when an inflow of economic benefits is likely (probable). It is recognized only once it is realized / virtually certain."
+  },
+  {
+    "id": 2,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — ASPE 3290",
+    "question": "Contingent Liabilities ASPE",
+    "answer": "Decision tree: Is the contingency likely? No → nothing required. Yes → is it measurable? No → disclose only. Yes → record (accrue) a provision. If there is a range of outcomes, record the most likely amount; if no amount is more likely than another, record the minimum of the range."
+  },
+  {
+    "id": 3,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37",
+    "question": "Contingent Liabilities (IFRS)",
+    "answer": "A provision is recognized only when ALL THREE are met: (1) a present obligation from a past event, (2) a probable outflow of resources (more likely than not, >50%), and (3) a reliable estimate can be made. If the outflow is possible but not probable → disclose as a contingent liability. If remote → nothing. Note: a warranty is a provision, not a contingent liability."
+  },
+  {
+    "id": 4,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37",
+    "question": "Measurement of contingent liabilities",
+    "answer": "Best estimate: large population of items → expected value (probability-weighted average). Single obligation → most likely outcome. Continuous range where every point is equally likely → midpoint of the range."
+  },
+  {
+    "id": 5,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37",
+    "question": "Contingent Assets",
+    "answer": "Contingent assets are NEVER recognized. Disclose only when an inflow of economic benefits is probable. Examples: a lawsuit the entity is likely to win, potential compensation. Recognize only when realization is virtually certain."
+  },
+  {
+    "id": 6,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 7 / IAS 1",
+    "question": "Bank Indebtedness",
+    "answer": "A bank overdraft (negative cash balance) is presented as a current liability. Bank overdrafts repayable on demand form part of cash and cash equivalents for the cash flow statement."
+  },
+  {
+    "id": 7,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15 / ASPE 3400",
+    "question": "Loyalty Programs",
+    "answer": "Loyalty points are a separate performance obligation. Allocate part of the transaction price to the points based on their relative standalone selling price, and recognize that revenue when the points are redeemed or expire. Under ASPE 3400, the value of award credits is recorded as deferred revenue until redeemed."
+  },
+  {
+    "id": 8,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37 / IFRS 15",
+    "question": "Warranty",
+    "answer": "A warranty is a liability. Assurance-type warranty (covers defects that existed at sale) → a provision under IAS 37, estimated from historical experience. Service-type warranty (extra coverage the customer pays for) → a separate performance obligation under IFRS 15, with revenue recognized over the warranty period."
+  },
+  {
+    "id": 9,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Financial Asset",
+    "answer": "A financial asset is measured at AMORTISED COST if: (1) it is held in a business model whose objective is to collect contractual cash flows, AND (2) the contractual cash flows are solely payments of principal and interest (SPPI). It is measured at FV THROUGH OCI if: it is held in a business model both to collect cash flows AND to sell, AND the cash flows are SPPI. Otherwise → FV through profit or loss."
+  },
+  {
+    "id": 10,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IAS 32 / ASPE 3856",
+    "question": "Financial Instruments",
+    "answer": "A financial instrument is any contract that gives rise to a financial asset of one entity and a financial liability OR equity instrument of another entity. A warranty for repairs is usually NOT a financial instrument — there is no contractual obligation to deliver cash or another financial asset."
+  },
+  {
+    "id": 11,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 1 / IAS 10",
+    "question": "Dividends Payable",
+    "answer": "A dividends payable arises when the board of directors declares a dividend but has not yet paid it. At the declaration date the obligation exists → recognize dividends payable. DR Retained earnings / CR Dividends payable."
+  },
+  {
+    "id": 12,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 1",
+    "question": "Current Liabilities",
+    "answer": "A liability is current when AT LEAST ONE applies: (a) expected to be settled in the normal operating cycle; (b) held primarily for trading; (c) due to be settled within 12 months of the reporting date; (d) the entity does NOT have the right to defer settlement for at least 12 months after the reporting date. All other liabilities are non-current."
+  },
+  {
+    "id": 13,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 1 / Conceptual Framework",
+    "question": "Liabilities",
+    "answer": "A liability is a PRESENT obligation arising from PAST events, the settlement of which is expected to result in an OUTFLOW of resources embodying economic benefits. (ASPE 1510 deals with the presentation of current assets and current liabilities.)"
+  },
+  {
+    "id": 14,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Agent (Principal – Agent Arrangements)",
+    "answer": "An entity is an AGENT if it does NOT control the good or service before it is transferred to the customer. Indicators of control (principal): (1) the entity is primarily responsible for fulfilling the promise; (2) the entity has inventory risk; (3) the entity has discretion in establishing prices. An agent records only its commission/fee as revenue."
+  },
+  {
+    "id": 15,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — ASPE 3400 / IFRS 15",
+    "question": "Principal-Agent Arrangements",
+    "answer": "Revenue excludes amounts collected on behalf of third parties. Assess whether the entity is principal or agent. PRINCIPAL → records GROSS revenue. AGENT → records only its commission or fees as revenue."
+  },
+  {
+    "id": 16,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Bill & Hold Arrangements",
+    "answer": "The entity bills the customer but keeps physical possession of the product. Revenue is recognized when the CUSTOMER OBTAINS CONTROL, which requires ALL of: (a) the reason for bill-and-hold is substantive (e.g. customer requested it); (b) the product is identified separately as belonging to the customer; (c) the product is ready for physical transfer; (d) the entity cannot use the product or direct it to another customer."
+  },
+  {
+    "id": 17,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — ASPE 3400",
+    "question": "Long Term Contracts",
+    "answer": "Percentage of completion method: used when performance consists of MORE THAN ONE act — recognize revenue progressively as work is completed. Completed contract method: used when performance is a SINGLE act — recognize revenue only at the end of the contract."
+  },
+  {
+    "id": 18,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — ASPE 3400",
+    "question": "Percentage of Completion Method",
+    "answer": "% complete = costs incurred to date ÷ total estimated contract costs. Revenue to recognize = % complete × total contract price − revenue recognized in prior periods. (Common input method: cost-to-cost.)"
+  },
+  {
+    "id": 19,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — ASPE 3400",
+    "question": "Revenue ASPE",
+    "answer": "Revenue is recognized only when ALL THREE are met: (1) performance is achieved (risks and rewards have transferred to the buyer); (2) revenue can be measured reliably; (3) collectability is reasonably assured."
+  },
+  {
+    "id": 20,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — ASPE 3400",
+    "question": "Upfront fees ASPE",
+    "answer": "When an upfront fee is received, assess whether it relates to a performance obligation. If it is part of a performance obligation → include it in revenue as that obligation is satisfied. If it is separate from any performance obligation → record it separately (defer and recognize as earned)."
+  },
+  {
+    "id": 21,
+    "chapter": "Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475",
+    "page": "Orange — ASPE 3475",
+    "question": "No current assets HFS ASPE",
+    "answer": "A non-current asset held for sale is measured at the LOWER of its carrying value and fair value less costs to sell. Depreciation/amortization STOPS once classified as held for sale. It is presented separately on the balance sheet."
+  },
+  {
+    "id": 22,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 700 / CAS 705",
+    "question": "Adverse Opinion",
+    "answer": "Issued when the auditor finds misstatements that are BOTH material AND pervasive, making the financial statements misleading as a whole. (Contrast: a qualified opinion is for misstatements that are material but NOT pervasive.)"
+  },
+  {
+    "id": 23,
+    "chapter": "Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475",
+    "page": "Orange — IFRS 5",
+    "question": "Non current assets HFS",
+    "answer": "Classification — ALL must be met: (1) available for immediate sale in its present condition; (2) management is committed to a plan to sell; (3) an active program to find a buyer has begun; (4) the asset is marketed at a reasonable price; (5) sale is expected within ONE year; (6) significant changes to the plan are unlikely."
+  },
+  {
+    "id": 24,
+    "chapter": "Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475",
+    "page": "Orange — IFRS 5 / ASPE 3475",
+    "question": "Measurement of non current assets HFS",
+    "answer": "On classification as held for sale, measure at the LOWER of carrying value and fair value less costs to sell — no gain is recognized at initial classification. Depreciation STOPS. Any impairment loss goes to income. Under ASPE 3475, a later gain can be recognized only up to the cumulative impairment loss recorded."
+  },
+  {
+    "id": 25,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16 / ASPE 3061",
+    "question": "Units of Depreciation Method",
+    "answer": "Depreciation per unit = (cost − residual value) ÷ estimated total units of production. Depreciation expense = depreciation per unit × actual units produced. NOT prorated for partial periods."
+  },
+  {
+    "id": 26,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Contract Modification",
+    "answer": "A contract modification is treated as a SEPARATE contract when BOTH are met: (1) the change adds DISTINCT goods or services, AND (2) the price increases by an amount that reflects the standalone selling price of those additional goods or services."
+  },
+  {
+    "id": 27,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Variable Consideration",
+    "answer": "Expected value: uses the probability-weighted range of possible outcomes — best when there are many possible outcomes. Most likely amount: uses the single most likely outcome — best when there are only two possible outcomes. Include variable consideration only to the extent it is highly probable a significant reversal will not occur (the constraint)."
+  },
+  {
+    "id": 28,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Revenue IFRS",
+    "answer": "The 5-step model: (1) Identify the contract. (2) Identify the performance obligations. (3) Determine the transaction price. (4) Allocate the transaction price to the performance obligations. (5) Recognize revenue when (or as) each performance obligation is satisfied."
+  },
+  {
+    "id": 29,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Recording a Return",
+    "answer": "When goods are returned: DR Refund liability / CR Cash (refund the customer). DR Inventory — right to recover products / CR Cost of sales (reverse the cost of the returned goods). At the original sale, record a refund liability for expected returns and an asset for the right to recover the products."
+  },
+  {
+    "id": 30,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Consignment",
+    "answer": "Consignor: keeps the goods as inventory; recognizes sales revenue only when the consignee sells to the end customer. Consignee: does NOT record the goods as inventory; records only its commission as revenue when the goods are sold."
+  },
+  {
+    "id": 31,
+    "chapter": "Revenue — IFRS 15 / ASPE 3400",
+    "page": "Red — IFRS 15",
+    "question": "Commercial Substance",
+    "answer": "A transaction has commercial substance when the risk, timing or amount of the entity's future cash flows is expected to change SIGNIFICANTLY as a result of it — i.e. the cash-flow configuration of the asset received differs significantly from that of the asset given up, or its entity-specific value differs significantly. (Also the test for non-monetary exchanges — ASPE 3831 / IAS 16 / IAS 38 — and for contract modifications.)"
+  },
+  {
+    "id": 32,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Cash Generating Unit (CGU)",
+    "answer": "When the recoverable amount of an individual asset cannot be determined, test impairment at the CGU level. A CGU is the smallest group of assets that generates cash inflows largely independent of other assets. Example: a chain of stores — each store is a CGU."
+  },
+  {
+    "id": 33,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36 / ASPE 3063",
+    "question": "Tests for impairment",
+    "answer": "IAS 36: test ANNUALLY for goodwill and indefinite-life intangible assets; test other assets only when indicators of impairment exist. ASPE 3063: monitor for indicators of impairment and test when indicators exist (no annual test)."
+  },
+  {
+    "id": 34,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Recoverable Amount",
+    "answer": "Recoverable amount is the HIGHER of: (1) fair value less costs of disposal, and (2) value in use (the present value of future cash flows from the asset). It is needed to calculate an impairment loss."
+  },
+  {
+    "id": 35,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Impairment of Goodwill",
+    "answer": "Goodwill is not a separately identifiable asset — it must be assigned to a CGU on the acquisition date. When an impairment loss exists, allocate it FIRST to goodwill, then pro-rata to the other assets in the CGU. An impairment loss on goodwill can NEVER be reversed."
+  },
+  {
+    "id": 36,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Reversal of Impairment Loss",
+    "answer": "A reversal is permitted only if there are indications that the recoverable amount has increased since the impairment was recognized. The asset is written up to the LESSER of: its recoverable amount, and its carrying amount had it never been written down. DR Accumulated impairment loss / CR Recovery of impairment loss (income). Note: ASPE 3063 does NOT permit reversals."
+  },
+  {
+    "id": 37,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Impairment IFRS",
+    "answer": "An asset is impaired when its carrying amount EXCEEDS its recoverable amount. Write it down to its recoverable amount. Impairment loss = carrying amount − recoverable amount. DR Impairment loss / CR Accumulated impairment loss."
+  },
+  {
+    "id": 38,
+    "chapter": "Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475",
+    "page": "Orange — IFRS 5 / ASPE 3475",
+    "question": "Discontinued Operations",
+    "answer": "A discontinued operation is a COMPONENT that: (1) represents a separate major line of business or geographical area; OR (2) is part of a single coordinated plan to dispose of a separate major line of business or geographical area; OR (3) is a subsidiary acquired exclusively with a view to resale. Assessed at the component level, not asset by asset."
+  },
+  {
+    "id": 39,
+    "chapter": "Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475",
+    "page": "Orange — IFRS 5 / ASPE 3475",
+    "question": "Measurement of discontinued operations",
+    "answer": "The assets of the component are measured at the LOWER of carrying value and fair value less costs to sell. If it is not a component, do not present it as a discontinued operation."
+  },
+  {
+    "id": 40,
+    "chapter": "Related Parties — ASPE 3840",
+    "page": "Grey — ASPE 3840",
+    "question": "Related Parties",
+    "answer": "Related parties exist when one party can control or significantly influence the decisions of another. Includes: an entity you control; an entity that controls you; key management personnel (e.g. directors); and members of the immediate family of a related party."
+  },
+  {
+    "id": 41,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 7",
+    "question": "Cash Equivalent",
+    "answer": "Cash equivalents are short-term, highly liquid investments that are readily convertible to known amounts of cash and subject to an insignificant risk of changes in value — generally maturing within 3 months of acquisition."
+  },
+  {
+    "id": 42,
+    "chapter": "Related Parties — ASPE 3840",
+    "page": "Grey — ASPE 3840",
+    "question": "Related Party Transaction @ carrying amount",
+    "answer": "Measure at CARRYING AMOUNT when the transaction LACKS commercial substance — whatever the course of operations. Also at carrying amount when NOT in the normal course of operations and ANY of these fails: (1) a substantive change in ownership, (2) commercial substance, (3) the exchange amount is supported by independent evidence. Any difference between the carrying amounts exchanged goes to EQUITY, not income."
+  },
+  {
+    "id": 43,
+    "chapter": "Related Parties — ASPE 3840",
+    "page": "Grey — ASPE 3840",
+    "question": "Related Party Transactions @ exchange amount",
+    "answer": "Measure at the EXCHANGE AMOUNT (the consideration agreed by the related parties — not necessarily fair value) when the transaction IS in the normal course of operations AND has commercial substance. When NOT in the normal course, exchange amount only if ALL THREE hold: substantive change in ownership + commercial substance + independent evidence supporting the exchange amount. Gain/loss goes to INCOME. Exception: a non-monetary swap of product held for sale to facilitate sales is measured at carrying amount."
+  },
+  {
+    "id": 44,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — IAS 7",
+    "question": "Cash",
+    "answer": "Includes: cash on hand, bank deposits (savings and chequing accounts), petty cash, and foreign currency readily exchangeable to CAD. Excludes: restricted cash and publicly traded common shares (those are investments)."
+  },
+  {
+    "id": 45,
+    "chapter": "Government Grants — IAS 20 / ASPE 3800",
+    "page": "Yellow — IAS 20 / ASPE 3800",
+    "question": "Recognition of Govt Grants",
+    "answer": "Recognize a grant when there is REASONABLE ASSURANCE that: (1) the entity will comply with the conditions attached to the grant, AND (2) the grant will be received. Grant received before conditions are met → recognize a liability (deferred government grant). Conditions met but grant not yet received → recognize an asset (grant receivable)."
+  },
+  {
+    "id": 46,
+    "chapter": "Government Grants — IAS 20 / ASPE 3800",
+    "page": "Yellow — IAS 20",
+    "question": "Types of Grants",
+    "answer": "Grants related to INCOME (cover an expense): recognize when the related expense occurs. Gross method → \"other income\". Net method → deduct from the expense. Grants related to ASSETS: recognize over the asset's life as it is depreciated. Gross method → record deferred income and amortize it. Net method → reduce the carrying amount of the asset (and depreciate the lower amount)."
+  },
+  {
+    "id": 47,
+    "chapter": "Government Grants — IAS 20 / ASPE 3800",
+    "page": "Yellow — IAS 20 / ASPE 3800",
+    "question": "Government Grants",
+    "answer": "IFRS (IAS 20): non-monetary grants are recognized at fair value OR at a nominal amount. ASPE (3800): non-monetary grants are always recorded at fair value."
+  },
+  {
+    "id": 48,
+    "chapter": "Related Parties — ASPE 3840",
+    "page": "Grey — ASPE 3840",
+    "question": "Non-Arms Length",
+    "answer": "A non-arm's length transaction is a transaction between related parties — people or entities that are not dealing at arm's length. Examples: a spouse, children and other immediate family members. (A cousin is not a related party unless they control or significantly influence the entity.)"
+  },
+  {
+    "id": 49,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 320",
+    "question": "Materiality",
+    "answer": "Rule-of-thumb thresholds: For-profit entities — 3–7% of net income before tax; 1–3% of revenue or expenses; 1–3% of total assets; 3–5% of total equity. Not-for-profit entities — 1–3% of revenue or expenses; 1–3% of total assets. If the entity is sensitive (e.g. near a loan covenant or a loss), use the LOWER percentage."
+  },
+  {
+    "id": 50,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 23 / ASPE 3061",
+    "question": "Borrowing Costs",
+    "answer": "IAS 23 REQUIRES capitalization of borrowing costs directly attributable to a QUALIFYING ASSET (one that takes a substantial period to get ready for use or sale). All other borrowing costs are expensed. Under ASPE, capitalization is a policy choice — borrowing costs may be capitalized or expensed."
+  },
+  {
+    "id": 51,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16 / ASPE 3061",
+    "question": "Amortization",
+    "answer": "Straight-line amortization (depreciation) = (cost − residual value) ÷ useful life. Other methods: declining balance and units of production. (There is no \"greater of\" two formulas.)"
+  },
+  {
+    "id": 52,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16",
+    "question": "Bearer Plants",
+    "answer": "Bearer plants are living plants that: (1) are used in the production or supply of agricultural produce; (2) are expected to bear produce for more than one period; and (3) have only a remote likelihood of being sold as agricultural produce. Examples: apple trees, grapevines. Accounted for under IAS 16 (PPE)."
+  },
+  {
+    "id": 53,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16",
+    "question": "Revaluation Model",
+    "answer": "Revaluation UP (gain): recognize in profit or loss up to the amount of any prior revaluation loss on that asset; the rest goes to OCI (revaluation surplus). Revaluation DOWN (loss): recognize in OCI first, to the extent of any existing revaluation surplus for that asset; the remainder goes to profit or loss."
+  },
+  {
+    "id": 54,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — ASPE 3063",
+    "question": "Impairment loss ASPE",
+    "answer": "Impairment loss under ASPE 3063 = carrying value − fair value. (Recognized only after the recoverability test fails — i.e. the carrying amount exceeds the undiscounted future cash flows.)"
+  },
+  {
+    "id": 55,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — ASPE 3064",
+    "question": "Intangible Assets ASPE",
+    "answer": "Under ASPE 3064, development costs may be CAPITALIZED or EXPENSED — it is a policy choice (unlike IFRS, where capitalization is required once the criteria are met). ASPE gives no specific guidance for intangible assets obtained by way of a government grant."
+  },
+  {
+    "id": 56,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — ASPE 3063",
+    "question": "Impairment",
+    "answer": "Under ASPE 3063, a long-lived asset is impaired if its carrying amount (NBV) exceeds the UNDISCOUNTED expected future cash flows (not adjusted for time value of money). If impaired, write it down to fair value. Impairment loss = carrying amount − fair value. Reversal of an impairment loss is NOT permitted under ASPE."
+  },
+  {
+    "id": 57,
+    "chapter": "Related Parties — ASPE 3840",
+    "page": "Grey — ASPE 3840",
+    "question": "RPT's @exchange amount",
+    "answer": "When a related party transaction is measured at the exchange amount, the difference between the carrying amount and the exchange amount is recognized as a gain or loss in income."
+  },
+  {
+    "id": 58,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 330",
+    "question": "Test of Controls",
+    "answer": "Tests whether the client's controls are operating effectively. The client says it has a control; the auditor tests whether that control is performed consistently and as designed."
+  },
+  {
+    "id": 59,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 330",
+    "question": "Combined Approach",
+    "answer": "Relies on internal controls. The auditor tests the controls; if they work, the auditor still does substantive testing but on a SMALLER sample. Best when there are many small transactions and controls are good."
+  },
+  {
+    "id": 60,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 330",
+    "question": "Substantive Approach",
+    "answer": "Substantive procedures only — sampling, tracing and confirming amounts to the general ledger. Not concerned with internal controls. Used when control risk is HIGH (controls are weak or not tested)."
+  },
+  {
+    "id": 61,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37",
+    "question": "Measurement of Onerous Contracts",
+    "answer": "The provision is measured at the LOWER of: (1) the net cost of fulfilling the contract, and (2) the penalty/compensation for not fulfilling it. If the contract becomes more onerous, increase the provision (and vice versa). DR Loss on onerous contract / CR Provision for onerous contract."
+  },
+  {
+    "id": 62,
+    "chapter": "Contingencies & Provisions — IAS 37 / ASPE 3290",
+    "page": "Purple — IAS 37",
+    "question": "Onerous Contracts",
+    "answer": "An onerous contract is one where the unavoidable costs of meeting the obligations EXCEED the economic benefits expected from it. If the contract can be cancelled without paying compensation, it is NOT onerous. Before recognizing the provision, recognize any impairment loss on assets dedicated to the contract (IAS 36)."
+  },
+  {
+    "id": 63,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Cutoff",
+    "answer": "Assertion: were transactions recorded in the CORRECT period? Risk: understatement of accounts. Procedure: inspect supporting documents to verify the date of payment or delivery."
+  },
+  {
+    "id": 64,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Completeness",
+    "answer": "Assertion concerned with UNDERSTATEMENTS — \"C U Later Tracy!\" Risk: inventory is understated. Procedure: trace from the FLOOR to the records (reperform the inventory count; what is on the floor but not in the GL?)."
+  },
+  {
+    "id": 65,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Existence",
+    "answer": "Assertion concerned with OVERSTATEMENTS. Risk: accounts receivable is overstated. Procedure: obtain confirmations to test the existence of the AR balance; vouch invoices from the records (sheet) to the floor."
+  },
+  {
+    "id": 66,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Rights & Obligation",
+    "answer": "Applies only to BALANCE SHEET items. Assertion: does the entity actually own the assets / owe the liabilities? Procedures: inspect contracts and agreements; test whether the entity is in compliance with their conditions."
+  },
+  {
+    "id": 67,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Accuracy Valuation Allocation",
+    "answer": "Assertion: are items recorded at the APPROPRIATE amounts? Procedure: inspection — examine receipts, contracts and supporting documents."
+  },
+  {
+    "id": 68,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Balance Sheet Assertions",
+    "answer": "EXISTENCE, COMPLETENESS, ACCURACY / VALUATION & ALLOCATION, RIGHTS & OBLIGATIONS, CLASSIFICATION, PRESENTATION."
+  },
+  {
+    "id": 69,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — CAS 315",
+    "question": "Income Statement Assertions",
+    "answer": "OCCURRENCE, COMPLETENESS, ACCURACY, CUTOFF, CLASSIFICATION, PRESENTATION."
+  },
+  {
+    "id": 70,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — ASPE 3831 / IAS 16",
+    "question": "Reciprocal non monetary transaction",
+    "answer": "An exchange of non-monetary assets between two parties. Measured at fair value when the transaction has commercial substance. (Under ASPE 3831, the fair value of the asset GIVEN UP is preferred when both fair values are known.)"
+  },
+  {
+    "id": 71,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — ASPE 3831",
+    "question": "Non reciprocal NMT",
+    "answer": "A one-sided transfer of a non-monetary asset (no asset is given in exchange). Recognized at CARRYING VALUE."
+  },
+  {
+    "id": 72,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — ASPE 3831 / IAS 16 / IAS 38",
+    "question": "Non monetary TSCs",
+    "answer": "IFRS: when both fair values are known, use the fair value of the ASSET RECEIVED (if it can be reliably measured; otherwise use the fair value of the asset given up). ASPE 3831: the fair value of the asset GIVEN UP receives preference."
+  },
+  {
+    "id": 73,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Gross Margin",
+    "answer": "Gross margin % = (selling price − cost) ÷ selling price."
+  },
+  {
+    "id": 74,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Inventory Markup %",
+    "answer": "Markup % = (selling price − cost) ÷ cost."
+  },
+  {
+    "id": 75,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "FIFO",
+    "answer": "First in, first out. In a period of RISING prices, FIFO gives the lowest COGS and therefore the HIGHEST net income (ending inventory reflects the most recent, higher costs)."
+  },
+  {
+    "id": 76,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Weighted avg method",
+    "answer": "Average cost = (beginning inventory cost + cost of purchases to date) ÷ (beginning inventory quantity + purchase quantity). Periodic system: one average for the entire period. Perpetual system: a new average after each purchase. In rising prices, weighted average gives LOWER net income than FIFO."
+  },
+  {
+    "id": 77,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Under/Overstatement of Inventory",
+    "answer": "Ending inventory UNDERSTATED → COGS overstated → net income UNDERSTATED (and vice versa). The error reverses in the next period: an understated ending inventory becomes an understated opening inventory, overstating next year's income."
+  },
+  {
+    "id": 78,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Specific Identification",
+    "answer": "Specific costs are assigned to individual items of inventory. Used when items are NOT interchangeable — unique, high-value items (e.g. cars, jewellery). When items ARE interchangeable, use FIFO or weighted average."
+  },
+  {
+    "id": 79,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "COGS",
+    "answer": "COGS = opening inventory + purchases − ending inventory. (Cost of goods available for sale = opening inventory + purchases.)"
+  },
+  {
+    "id": 80,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "INVENTORY",
+    "answer": "Inventory is measured at the LOWER of cost and net realizable value (NRV). If NRV is below cost, write the inventory down to NRV. A write-down can be reversed if NRV later recovers (under both IAS 2 and ASPE 3031)."
+  },
+  {
+    "id": 81,
+    "chapter": "Inventory — IAS 2 / ASPE 3031",
+    "page": "Teal — IAS 2 / ASPE 3031",
+    "question": "Net Realizable Value (NRV)",
+    "answer": "NRV = estimated selling price − estimated costs of completion − estimated costs necessary to make the sale."
+  },
+  {
+    "id": 82,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — ASPE 3061",
+    "question": "PPE ASPE",
+    "answer": "PPE is measured at cost. PPE are identifiable tangible assets that meet ALL of: (1) used in the business to provide goods or services, earn rental income, or for administrative purposes; (2) expected to be used over the long term; (3) NOT held for sale in the ordinary course of business."
+  },
+  {
+    "id": 83,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16 / ASPE 3061",
+    "question": "PPE Costs",
+    "answer": "Capitalize: delivery and handling, site preparation, installation, professional (legal) fees, testing that the asset works, and the estimated cost of dismantling/retiring the asset. Expense: general maintenance, insurance, employee training."
+  },
+  {
+    "id": 84,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — IAS 38",
+    "question": "Research Costs",
+    "answer": "Under IAS 38, research costs are EXPENSED as incurred (never capitalized). Examples: obtaining new knowledge, searching for and evaluating research findings, determining alternatives for new products or processes."
+  },
+  {
+    "id": 85,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — IAS 38",
+    "question": "Derecognition of an Intangible Asset",
+    "answer": "Derecognize an intangible asset when it is disposed of OR when no future economic benefits are expected from its use. Gain/loss on disposal = proceeds on disposal − carrying value."
+  },
+  {
+    "id": 86,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — IAS 38",
+    "question": "Recognition of an Intangible Asset",
+    "answer": "Recognize an intangible asset when: (1) future economic benefits are PROBABLE, and (2) the cost of the asset can be measured reliably. Initially measured at COST. DR Intangible asset / CR Accounts payable or Cash."
+  },
+  {
+    "id": 87,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — IAS 38",
+    "question": "Intangible Assets",
+    "answer": "An intangible asset must meet the definition: (1) IDENTIFIABLE (separable or arising from contractual/legal rights); (2) CONTROLLED by the entity; (3) expected to give rise to FUTURE ECONOMIC BENEFITS. Covers research, development and other intangibles. Disclosure: whether the useful life is finite or indefinite."
+  },
+  {
+    "id": 88,
+    "chapter": "Intangible Assets — IAS 38 / ASPE 3064",
+    "page": "Brown — IAS 38",
+    "question": "Development Costs",
+    "answer": "Capitalize development costs ONLY if all SIX criteria are met (technical feasibility, intent to complete, ability to use/sell, probable future benefits, adequate resources, reliable measurement). Amortize over the SHORTER of its useful life and its legal life."
+  },
+  {
+    "id": 89,
+    "chapter": "Foreign Currency — IAS 21 / ASPE 1651",
+    "page": "Pink — IAS 21",
+    "question": "Non monetary items of fx TSCs (subsequent measurement)",
+    "answer": "Non-monetary items (inventory, PPE, prepaid expenses, intangible assets) are measured at HISTORICAL COST — they are NOT retranslated at the closing rate, so no gains or losses arise until derecognition. (Note: the accounts payable for inventory bought on credit IS a monetary item and IS retranslated — that is where the FX gain/loss arises.)"
+  },
+  {
+    "id": 90,
+    "chapter": "Foreign Currency — IAS 21 / ASPE 1651",
+    "page": "Pink — IAS 21",
+    "question": "Monetary items subsequent measurement of fx TSCs",
+    "answer": "Monetary items (cash, receivables, payables, loans) are translated at the CLOSING rate at the end of the reporting period. Exchange gains and losses are recognized in PROFIT OR LOSS. Example: a US$ payable is retranslated at year-end; if the CAD weakened, record an FX loss."
+  },
+  {
+    "id": 91,
+    "chapter": "Foreign Currency — IAS 21 / ASPE 1651",
+    "page": "Pink — IAS 21 / ASPE 1651",
+    "question": "Foreign Currency TSCs",
+    "answer": "IAS 21 deals with the effects of changes in foreign exchange rates. ASPE 1651 is foreign currency translation. Initial measurement: translate the foreign currency amount into CAD using the SPOT RATE at the date of the transaction."
+  },
+  {
+    "id": 92,
+    "chapter": "Foreign Currency — IAS 21 / ASPE 1651",
+    "page": "Pink — IAS 21",
+    "question": "Non monetary items measure @ fv (for fx TSCs)",
+    "answer": "A non-monetary item measured at fair value is translated using the exchange rate at the DATE THE FAIR VALUE WAS DETERMINED. If the related gain or loss is recognized in OCI, the exchange difference goes to OCI too."
+  },
+  {
+    "id": 93,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — ASPE 3063",
+    "question": "Testing for impairment ASPE",
+    "answer": "Recognize an impairment loss when the carrying amount exceeds fair value. Steps: (1) TEST OF RECOVERABILITY — compare the carrying amount to the undiscounted expected future cash flows. If the carrying amount is higher, the asset fails the test. (2) Measure the loss as carrying amount − fair value. Test whenever events or changes in circumstances indicate the carrying amount may not be recoverable."
+  },
+  {
+    "id": 94,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36 / ASPE 3063",
+    "question": "Impairment",
+    "answer": "An asset is impaired when its carrying amount EXCEEDS its recoverable amount — i.e. the entity can no longer recover the asset's value through use or sale. Under IFRS, write it down to its recoverable amount (higher of fair value less costs of disposal and value in use)."
+  },
+  {
+    "id": 95,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Testing for impairment IFRS",
+    "answer": "Steps: (1) Determine the asset grouping — individual asset, or a CGU if the asset does not generate independent cash flows. (2) Assess whether impairment indicators exist. (3) Calculate recoverable amount = HIGHER of fair value less costs of disposal and value in use (present value of future cash flows). (4) If carrying amount > recoverable amount, an impairment exists — record the loss."
+  },
+  {
+    "id": 96,
+    "chapter": "Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700",
+    "page": "Magenta — IAS 1 / CAS 570",
+    "question": "Going Concern",
+    "answer": "Going concern: the entity is expected to keep operating for the foreseeable future. Going concern UNCERTAINTY: the entity MIGHT not be able to keep operating — disclose the uncertainty. NO LONGER a going concern: the entity is expected to shut down or liquidate — financial statements are prepared on a liquidation basis, not a going-concern basis."
+  },
+  {
+    "id": 97,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IAS 32",
+    "question": "Financial Investment IFRS",
+    "answer": "Under IAS 32, a contract is a financial instrument when one party receives a FINANCIAL ASSET and the other party incurs a FINANCIAL LIABILITY or issues an equity instrument. Example: a note receivable is a financial asset; the corresponding note payable is a financial liability."
+  },
+  {
+    "id": 98,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — ASPE 3856",
+    "question": "Financial Investment ASPE",
+    "answer": "Under ASPE 3856, an instrument is a financial instrument when it creates a financial asset for one entity and a financial liability (or equity) for another. Example: a financial asset gives the holder the right to receive cash."
+  },
+  {
+    "id": 99,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Recovery of AR previously written off",
+    "answer": "Two steps: (1) Reinstate the receivable — DR Accounts receivable / CR Allowance for doubtful accounts. (2) Record the cash receipt — DR Cash / CR Accounts receivable."
+  },
+  {
+    "id": 100,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "A/R indicators of impairment",
+    "answer": "Indicators that a receivable is impaired: overdue account balances, and concerns about the financial health of the debtor (e.g. bankruptcy, missed payments, deteriorating credit)."
+  },
+  {
+    "id": 101,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Allowance for Doubtful Account",
+    "answer": "When bad debts are expected → record the allowance: DR Bad debt expense / CR Allowance for doubtful accounts (AFDA). When a specific account goes bad → write it off against the allowance: DR AFDA / CR Accounts receivable. (A write-off does not affect net income or the net carrying amount of AR.)"
+  },
+  {
+    "id": 102,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — General (AR)",
+    "question": "Gross Method (AR discounts)",
+    "answer": "Gross method: record the sale and the receivable at the FULL (gross) invoice amount. Example: $50,000 sale, terms 1/15, net 30. At sale: DR AR $50,000 / CR Sales $50,000. If the customer pays within 15 days and takes the 1% discount: DR Cash $49,500 / DR Sales discounts $500 / CR AR $50,000. If paid after the discount period: DR Cash $50,000 / CR AR $50,000."
+  },
+  {
+    "id": 103,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — General (AR)",
+    "question": "Net Method (AR discounts)",
+    "answer": "Net method: record the sale and the receivable NET of the discount. Example: $50,000 sale, terms 1/15, net 30. At sale: DR AR $49,500 ($50,000 × 99%) / CR Sales $49,500. Paid within 15 days: DR Cash $49,500 / CR AR $49,500. Paid after the discount period: DR Cash $50,000 / CR AR $49,500 / CR Discounts forfeited (other revenue) $500."
+  },
+  {
+    "id": 104,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — General (AR)",
+    "question": "Accounts Receivable",
+    "answer": "Presented NET of the allowance for doubtful accounts (AFDA). The carrying amount of AR is NOT affected by a write-off, and there is no impact on net income when an AR is written off (the expense was recorded when the allowance was set up)."
+  },
+  {
+    "id": 105,
+    "chapter": "Property, Plant & Equipment — IAS 16 / ASPE 3061",
+    "page": "Navy — IAS 16 / ASPE 3061",
+    "question": "Double Declining Balance Method",
+    "answer": "DDB rate = (1 ÷ useful life) × 2, applied to the BEGINNING net book value (not cost). Do NOT subtract the residual value from cost at the start — but stop depreciating once the book value reaches the residual value."
+  },
+  {
+    "id": 106,
+    "chapter": "General / cross-cutting (no single standard fits)",
+    "page": "Black — General (AR)",
+    "question": "Net Method (AR Discounts)",
+    "answer": "Example: $150,000 sale, terms 1/10, net 30. At sale: DR AR $148,500 ($150,000 × 99%) / CR Sales $148,500. Paid within 10 days: DR Cash $148,500 / CR AR $148,500. Paid after the discount period: DR Cash $150,000 / CR AR $148,500 / CR Discounts forfeited (other revenue) $1,500. (Note: same method as card 103, different amounts.)"
+  },
+  {
+    "id": 107,
+    "chapter": "Impairment — IAS 36 / ASPE 3063",
+    "page": "Green — IAS 36",
+    "question": "Cash Generating Unit (CGUs)",
+    "answer": "A CGU is the smallest group of assets that generates cash inflows that are LARGELY INDEPENDENT of the cash inflows from other assets or groups of assets."
+  },
+  {
+    "id": 108,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Amortization Schedule",
+    "answer": "For a note receivable, each payment is split between interest and principal. At each payment date: DR Cash (payment received) / CR Interest income (effective interest on the carrying amount) / CR Notes receivable (the principal portion — the plug)."
+  },
+  {
+    "id": 109,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — ASPE 3856",
+    "question": "Straight line method (to record interest on N/Rs)",
+    "answer": "Straight-line interest = total interest over the life of the note ÷ number of periods. Total interest = face value of the note − present value at initial recognition. (ASPE 3856 permits the straight-line method; IFRS 9 requires the effective interest method.)"
+  },
+  {
+    "id": 110,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Market Rate (N/R)",
+    "answer": "When the stated rate on a note receivable does NOT equal the market rate — or the note is non-interest-bearing — initially record the note at its PRESENT VALUE, discounted using the MARKET rate."
+  },
+  {
+    "id": 111,
+    "chapter": "Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856",
+    "page": "Blue — IFRS 9 / ASPE 3856",
+    "question": "Notes Receivable",
+    "answer": "ASPE 3856: interest revenue is calculated using the effective interest method OR the straight-line method. IFRS 9: interest revenue must be calculated using the EFFECTIVE INTEREST method."
+  }
+]
