@@ -1,9 +1,10 @@
 <script lang="ts">
   import FlashcardDeck from '$lib/components/FlashcardDeck.svelte';
-  import flashcardsData from '$lib/data/flashcards.json';
-  import type { Flashcard } from '$lib/types/flashcard';
+  import flashcardsMarkdown from '$lib/data/flashcards.md?raw';
+  import { parseFlashcardsMarkdown } from '$lib/data/parseFlashcards';
 
-  const cards: Flashcard[] = flashcardsData;
+  const { cards, legend } = parseFlashcardsMarkdown(flashcardsMarkdown);
 </script>
 
-<FlashcardDeck {cards} />
+<FlashcardDeck {cards} {legend} />
+
