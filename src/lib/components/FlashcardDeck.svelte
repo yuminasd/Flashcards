@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import type { ColourLegendItem, Flashcard } from '$lib/types/flashcard';
   import AnswerRenderer from '$lib/components/AnswerRenderer.svelte';
   import {
@@ -6,7 +7,22 @@
     getCharacterPoseSrc,
     type CharacterPose
   } from '$lib/data/characters';
-  import { ArrowLeft, ArrowRight, ChevronDown, RotateCcw, Shuffle } from 'lucide-svelte';
+  import {
+    loadRatingsFromCookie,
+    saveRatingsToCookie,
+    type CardRating,
+    type RatingsMap
+  } from '$lib/data/ratingsCookie';
+  import {
+    ArrowLeft,
+    ArrowRight,
+    Check,
+    ChevronDown,
+    ChevronRight,
+    RotateCcw,
+    RotateCw,
+    Shuffle
+  } from 'lucide-svelte';
 
   type DeckPhase = 'idle' | 'transition-flip' | 'flip' | 'transition-left' | 'transition-right';
 
@@ -18,13 +34,30 @@
   let currentIndex = $state<number>(0);
   let phase = $state<DeckPhase>('idle');
   let isMenuOpen = $state<boolean>(false);
+  let expandedChapter = $state<string | null>(null);
+  let ratings = $state<RatingsMap>({});
+  let shuffleNotice = $state<string | null>(null);
 
   let touchStartX = $state<number | null>(null);
   let touchStartY = $state<number | null>(null);
   let answerScrollEl = $state<HTMLDivElement | null>(null);
   let activeTimer: ReturnType<typeof setTimeout> | null = null;
 
+  onMount(() => {
+    ratings = loadRatingsFromCookie();
+  });
+
   const chapters = $derived.by(() => Array.from(new Set(initialCards.map((c) => c.chapter))));
+
+  const cardsByChapter = $derived.by(() => {
+    const map = new Map<string, Flashcard[]>();
+    for (const card of initialCards) {
+      const list = map.get(card.chapter);
+      if (list) list.push(card);
+      else map.set(card.chapter, [card]);
+    }
+    return map;
+  });
 
   const filteredCards = $derived.by(() =>
     selectedChapter === 'ALL'
@@ -33,12 +66,17 @@
   );
 
   const deck = $derived(customOrder ?? filteredCards);
+  const understoodCount = $derived(
+    initialCards.filter((c) => ratings[c.id] === 'understood').length
+  );
+  const totalRatedCount = $derived(Object.keys(ratings).length);
 
   $effect(() => {
     return () => clearPendingTimer();
   });
 
   const currentCard = $derived(deck[currentIndex] ?? null);
+  const currentRating = $derived(currentCard ? (ratings[currentCard.id] ?? null) : null);
   const totalCards = $derived(deck.length);
   const progressValue = $derived(totalCards > 0 ? ((currentIndex + 1) / totalCards) * 100 : 0);
   const theme = $derived(
@@ -130,10 +168,50 @@
     }, 360);
   }
 
+  function setCardRating(cardId: number, rating: CardRating) {
+    const next = { ...ratings };
+    if (next[cardId] === rating) {
+      delete next[cardId];
+    } else {
+      next[cardId] = rating;
+    }
+    ratings = next;
+    saveRatingsToCookie(next);
+    shuffleNotice = null;
+  }
+
+  function clearAllRatings() {
+    ratings = {};
+    saveRatingsToCookie({});
+    shuffleNotice = null;
+    if (customOrder && customOrder.length === 0) {
+      customOrder = null;
+      currentIndex = 0;
+      phase = 'idle';
+    }
+  }
+
+  function toggleChapterExpand(topic: string) {
+    expandedChapter = expandedChapter === topic ? null : topic;
+  }
+
+  function jumpToCard(chapter: string, cardId: number) {
+    clearPendingTimer();
+    selectedChapter = chapter;
+    customOrder = null;
+    shuffleNotice = null;
+    const list = cardsByChapter.get(chapter) ?? [];
+    const idx = list.findIndex((c) => c.id === cardId);
+    currentIndex = idx >= 0 ? idx : 0;
+    phase = 'idle';
+    isMenuOpen = false;
+  }
+
   function selectChapter(chapter: string) {
     clearPendingTimer();
     selectedChapter = chapter;
     customOrder = null;
+    shuffleNotice = null;
     currentIndex = 0;
     phase = 'idle';
     isMenuOpen = false;
@@ -141,7 +219,15 @@
 
   function shuffleDeck() {
     clearPendingTimer();
-    const copy = [...filteredCards];
+    const pool = filteredCards.filter((c) => ratings[c.id] !== 'understood');
+    if (pool.length === 0) {
+      customOrder = [];
+      currentIndex = 0;
+      phase = 'idle';
+      shuffleNotice = 'All cards here are Understood! Clear ratings or pick another chapter.';
+      return;
+    }
+    const copy = [...pool];
     for (let i = copy.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [copy[i], copy[j]] = [copy[j], copy[i]];
@@ -149,12 +235,15 @@
     customOrder = copy;
     currentIndex = 0;
     phase = 'idle';
+    shuffleNotice = null;
+    isMenuOpen = false;
   }
 
   function resetDeck() {
     clearPendingTimer();
     selectedChapter = 'ALL';
     customOrder = null;
+    shuffleNotice = null;
     currentIndex = 0;
     phase = 'idle';
   }
@@ -250,10 +339,26 @@
       <!-- Progress Bar -->
       <div class="space-y-1.5">
         <div class="flex items-center justify-between text-xs font-semibold text-white/90">
-          <span>Progress</span>
-          <span>
-            {totalCards > 0 ? currentIndex + 1 : 0} / {totalCards} ({Math.round(progressValue)}%)
-          </span>
+          <div class="flex items-center gap-2">
+            <span>Progress</span>
+            <span class="text-[11px] font-medium text-emerald-400">
+              {understoodCount}/{initialCards.length} understood
+            </span>
+          </div>
+          <div class="flex items-center gap-2">
+            {#if totalRatedCount > 0}
+              <button
+                type="button"
+                onclick={clearAllRatings}
+                class="text-[11px] font-medium text-white/55 underline hover:text-white"
+              >
+                Clear
+              </button>
+            {/if}
+            <span>
+              {totalCards > 0 ? currentIndex + 1 : 0} / {totalCards} ({Math.round(progressValue)}%)
+            </span>
+          </div>
         </div>
         <div class="h-4 w-full overflow-hidden rounded-full bg-[#fdf2f8]">
           <div
@@ -289,8 +394,8 @@
         <button
           type="button"
           onclick={shuffleDeck}
-          aria-label="Shuffle cards"
-          title="Shuffle cards"
+          aria-label="Shuffle un-understood cards"
+          title="Shuffle (skips Understood cards)"
           class="flex h-[54px] w-[54px] shrink-0 items-center justify-center rounded-full bg-[#10b981] text-white shadow-md transition-transform active:scale-95"
         >
           <Shuffle class="h-5 w-5" />
@@ -307,58 +412,120 @@
         </button>
       </div>
 
-      <!-- Character & Colour Legend -->
+      {#if shuffleNotice}
+        <p
+          class="mt-2.5 rounded-xl border border-amber-400/30 bg-amber-500/15 px-3 py-2 text-xs font-medium text-amber-200"
+        >
+          {shuffleNotice}
+        </p>
+      {/if}
+
+      <!-- Character & Colour Legend with Expandable Chapter Cards -->
       {#if legend.length > 0}
         <div class="mt-4 border-t border-white/10 pt-3">
           <div class="mb-2 flex items-center justify-between">
             <span class="text-[11px] font-bold uppercase tracking-wider text-white/60">
-              Character & Colour Legend
+              Chapters & Character Legend
             </span>
-            <span class="text-[11px] text-white/45">Tap to filter</span>
+            <span class="text-[11px] text-white/45">Tap chapter to view cards</span>
           </div>
           <div class="grid grid-cols-1 gap-1.5">
             {#each legend as item}
               {@const itemTheme = getThemeForColour(item.colour)}
               {@const isSelected = selectedChapter === item.topic}
-              <button
-                type="button"
-                onclick={() => selectChapter(isSelected ? 'ALL' : item.topic)}
-                class="flex items-center gap-2.5 rounded-xl px-2.5 py-1.5 text-left transition-colors {isSelected
+              {@const isExpanded = expandedChapter === item.topic}
+              {@const chapterCards = cardsByChapter.get(item.topic) ?? []}
+              {@const chapterUnderstood = chapterCards.filter((c) => ratings[c.id] === 'understood').length}
+              <div
+                class="overflow-hidden rounded-xl transition-colors {isSelected
                   ? 'bg-white/15 ring-1 ring-white/25'
-                  : 'bg-white/[0.04] hover:bg-white/10'}"
+                  : 'bg-white/[0.04]'}"
               >
-                {#if itemTheme.character}
-                  <div
-                    class="h-8 w-8 shrink-0 overflow-hidden rounded-full ring-1 ring-white/20"
-                    style="background-color: {itemTheme.pastelBg}"
+                <div class="flex items-center gap-1.5 pr-2">
+                  <button
+                    type="button"
+                    onclick={() => toggleChapterExpand(item.topic)}
+                    class="flex min-w-0 flex-1 items-center gap-2.5 px-2.5 py-2 text-left transition-colors hover:bg-white/[0.05]"
                   >
-                    <img
-                      src={getCharacterPoseSrc(itemTheme.character, 'peek')}
-                      alt={itemTheme.characterName ?? item.colour}
-                      class="h-full w-full object-cover object-top"
+                    {#if itemTheme.character}
+                      <div
+                        class="h-8 w-8 shrink-0 overflow-hidden rounded-full ring-1 ring-white/20"
+                        style="background-color: {itemTheme.pastelBg}"
+                      >
+                        <img
+                          src={getCharacterPoseSrc(itemTheme.character, 'peek')}
+                          alt={itemTheme.characterName ?? item.colour}
+                          class="h-full w-full object-cover object-top"
+                        />
+                      </div>
+                    {:else}
+                      <div
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full ring-1 ring-white/20"
+                        style="background-color: {itemTheme.pastelBg}"
+                      >
+                        <span
+                          class="h-4 w-4 rounded-full shadow-sm"
+                          style="background-color: {itemTheme.circleColor}"
+                        ></span>
+                      </div>
+                    {/if}
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center gap-1.5 text-xs font-bold text-white">
+                        <span>{item.colour}</span>
+                        {#if itemTheme.characterName}
+                          <span class="truncate font-medium text-white/60">· {itemTheme.characterName}</span>
+                        {/if}
+                        <span class="ml-auto shrink-0 text-[10px] font-semibold text-white/55">
+                          {chapterUnderstood}/{chapterCards.length}
+                        </span>
+                      </div>
+                      <p class="truncate text-[11px] text-white/65">{item.topic}</p>
+                    </div>
+                    <ChevronRight
+                      class="h-4 w-4 shrink-0 text-white/50 transition-transform duration-200 {isExpanded ? 'rotate-90' : ''}"
                     />
-                  </div>
-                {:else}
-                  <div
-                    class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full ring-1 ring-white/20"
-                    style="background-color: {itemTheme.pastelBg}"
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick={() => selectChapter(isSelected ? 'ALL' : item.topic)}
+                    class="shrink-0 rounded-lg px-2 py-1 text-[10px] font-bold uppercase tracking-wide transition-colors {isSelected
+                      ? 'bg-[#10b981] text-white'
+                      : 'bg-white/10 text-white/75 hover:bg-white/20'}"
                   >
-                    <span
-                      class="h-4 w-4 rounded-full shadow-sm"
-                      style="background-color: {itemTheme.circleColor}"
-                    ></span>
+                    {isSelected ? 'Active' : 'Study'}
+                  </button>
+                </div>
+
+                {#if isExpanded && chapterCards.length > 0}
+                  <div class="space-y-1 border-t border-white/10 bg-black/20 px-2.5 py-2">
+                    {#each chapterCards as c}
+                      {@const r = ratings[c.id]}
+                      <button
+                        type="button"
+                        onclick={() => jumpToCard(item.topic, c.id)}
+                        class="flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-xs transition-colors {currentCard?.id === c.id
+                          ? 'bg-white/15 font-semibold text-white'
+                          : 'text-white/80 hover:bg-white/10'}"
+                      >
+                        <span class="w-6 shrink-0 text-[11px] font-bold text-white/45">#{c.id}</span>
+                        <span class="min-w-0 flex-1 truncate">{c.question}</span>
+                        {#if r === 'understood'}
+                          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#10b981]/20 text-[#34d399]" title="Understood">
+                            <Check class="h-3 w-3" />
+                          </span>
+                        {:else if r === 'review'}
+                          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-amber-300" title="Need Review">
+                            <RotateCw class="h-3 w-3" />
+                          </span>
+                        {:else}
+                          <span class="h-2 w-2 shrink-0 rounded-full bg-white/20"></span>
+                        {/if}
+                      </button>
+                    {/each}
                   </div>
                 {/if}
-                <div class="min-w-0 flex-1">
-                  <div class="flex items-center gap-1.5 text-xs font-bold text-white">
-                    <span>{item.colour}</span>
-                    {#if itemTheme.characterName}
-                      <span class="font-medium text-white/60">· {itemTheme.characterName}</span>
-                    {/if}
-                  </div>
-                  <p class="truncate text-[11px] text-white/65">{item.topic}</p>
-                </div>
-              </button>
+              </div>
             {/each}
           </div>
         </div>
@@ -423,6 +590,21 @@
       <!-- Dark Content Area below Character Card -->
       {#if phase === 'idle'}
         <div class="flex flex-1 flex-col items-center justify-center px-5 py-3 text-center">
+          {#if currentRating === 'understood'}
+            <span
+              class="mb-1.5 inline-flex items-center gap-1 rounded-full bg-[#10b981]/20 px-2.5 py-0.5 text-[11px] font-bold text-emerald-300"
+            >
+              <Check class="h-3 w-3" />
+              Understood
+            </span>
+          {:else if currentRating === 'review'}
+            <span
+              class="mb-1.5 inline-flex items-center gap-1 rounded-full bg-amber-500/20 px-2.5 py-0.5 text-[11px] font-bold text-amber-300"
+            >
+              <RotateCw class="h-3 w-3" />
+              Need Review
+            </span>
+          {/if}
           <button
             type="button"
             onclick={toggleFlip}
@@ -442,16 +624,71 @@
           class="flex min-h-0 flex-1 flex-col items-center overflow-y-auto overscroll-contain px-5 pb-5 pt-4 text-center"
         >
           <h2
-            class="font-display mb-3 shrink-0 text-[clamp(1.05rem,4.5vw,1.5rem)] leading-snug text-white"
+            class="font-display mb-2.5 shrink-0 text-[clamp(1.05rem,4.5vw,1.5rem)] leading-snug text-white"
           >
             {currentCard.chapter}
           </h2>
+
+          <!-- 2-Level Understanding Rating -->
+          <div class="mb-3.5 grid w-full shrink-0 grid-cols-2 gap-2">
+            <button
+              type="button"
+              onclick={() => setCardRating(currentCard.id, 'review')}
+              class="flex h-10 items-center justify-center gap-1.5 rounded-full border text-xs font-bold transition-all active:scale-95 {currentRating ===
+              'review'
+                ? 'border-amber-400 bg-amber-500/25 text-amber-200 shadow-sm'
+                : 'border-white/15 bg-white/[0.05] text-white/75 hover:bg-white/10'}"
+            >
+              <RotateCw class="h-3.5 w-3.5" />
+              Need Review
+            </button>
+
+            <button
+              type="button"
+              onclick={() => setCardRating(currentCard.id, 'understood')}
+              class="flex h-10 items-center justify-center gap-1.5 rounded-full border text-xs font-bold transition-all active:scale-95 {currentRating ===
+              'understood'
+                ? 'border-[#10b981] bg-[#10b981]/25 text-emerald-200 shadow-sm'
+                : 'border-white/15 bg-white/[0.05] text-white/75 hover:bg-white/10'}"
+            >
+              <Check class="h-3.5 w-3.5" />
+              Understood
+            </button>
+          </div>
+
           <AnswerRenderer answer={currentCard.answer} accent={theme.accent} />
         </div>
       {/if}
     {:else}
-      <div class="flex flex-1 items-center justify-center px-6 text-center">
-        <p class="text-sm text-white/70">No flashcards found for this selection.</p>
+      <div class="flex flex-1 flex-col items-center justify-center gap-3 px-6 text-center">
+        {#if filteredCards.length > 0 && customOrder !== null && customOrder.length === 0}
+          <p class="font-display text-2xl text-white">All Caught Up!</p>
+          <p class="text-sm text-white/75">
+            Every card in this selection is marked Understood, so Shuffle skipped them.
+          </p>
+          <div class="mt-2 flex items-center gap-2.5">
+            <button
+              type="button"
+              onclick={() => {
+                customOrder = null;
+                currentIndex = 0;
+                shuffleNotice = null;
+              }}
+              class="rounded-full bg-white/15 px-4 py-2 text-xs font-bold text-white hover:bg-white/25"
+            >
+              Show All ({filteredCards.length})
+            </button>
+            <button
+              type="button"
+              onclick={clearAllRatings}
+              class="rounded-full bg-[#10b981] px-4 py-2 text-xs font-bold text-white hover:opacity-90"
+            >
+              Clear Ratings
+            </button>
+          </div>
+        {:else}
+          <p class="text-sm text-white/70">No flashcards found for this selection.</p>
+        {/if}
       </div>
     {/if}
   </main>
