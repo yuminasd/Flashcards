@@ -623,10 +623,16 @@
           bind:this={answerScrollEl}
           class="flex min-h-0 flex-1 flex-col items-center overflow-y-auto overscroll-contain px-5 pb-5 pt-4 text-center"
         >
-          <h2
-            class="font-display mb-2.5 shrink-0 text-[clamp(1.05rem,4.5vw,1.5rem)] leading-snug text-white"
+          <span
+            class="mb-1 inline-block shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-wide"
+            style="background-color: {theme.badgeBg}; color: {theme.badgeText}"
           >
             {currentCard.chapter}
+          </span>
+          <h2
+            class="font-display mb-3 shrink-0 text-[clamp(1.2rem,5.2vw,1.65rem)] leading-tight text-white"
+          >
+            {currentCard.question}
           </h2>
 
           <!-- 2-Level Understanding Rating -->
