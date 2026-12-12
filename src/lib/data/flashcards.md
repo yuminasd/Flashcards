@@ -1,12 +1,13 @@
-# CPA Core 1 — Flashcards (111 cards)
+# CPA Core 1 — Flashcards (120 cards)
 
 <!--
 FORMAT — how to parse this file:
-- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–111) within each chapter.
+- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–120) within each chapter.
 - H3 (### <id>. <Title>) = one card. The line directly under it is "**Colour:** <colour> — <standard>".
 - Body lines: "**SUB-HEADER**" on its own line opens a labelled section; "- " = one idea per line;
   "1. " = an ordered step; "| ... |" = a comparison table; "→" = a decision flow or cause→effect.
 - Journal entries are bullets starting with "DR" / "CR". Formulas are bold lines of their own.
+- Framework labels: "**SAME FOR IFRS AND ASPE**" = rule identical under both; "**IFRS**"/"**ASPE**" sub-headers = framework-specific rules; "**IFRS ONLY**"/"**ASPE ONLY**" = applies to one framework only.
 - A single short line = a single short definition. No prose paragraphs longer than one line.
 -->
 
@@ -14,19 +15,20 @@ FORMAT — how to parse this file:
 
 | Colour | Standard / Topic |
 |---|---|
-| Red | Revenue — IFRS 15 / ASPE 3400 |
-| Purple | Contingencies & Provisions — IAS 37 / ASPE 3290 |
-| Blue | Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856 |
-| Green | Impairment — IAS 36 / ASPE 3063 |
-| Orange | Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475 |
-| Navy | Property, Plant & Equipment — IAS 16 / ASPE 3061 |
-| Brown | Intangible Assets — IAS 38 / ASPE 3064 |
-| Teal | Inventory — IAS 2 / ASPE 3031 |
-| Pink | Foreign Currency — IAS 21 / ASPE 1651 |
+| Pink | Revenue — IFRS 15 / ASPE 3400 (pookie 💕) |
+| Violet | Contingencies & Provisions — IAS 37 / ASPE 3290 |
+| Sky | Property, Plant & Equipment — IAS 16 / ASPE 3061 |
 | Yellow | Government Grants — IAS 20 / ASPE 3800 |
-| Grey | Related Parties — ASPE 3840 |
-| Magenta | Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700 |
+| Orange | Held for Sale & Discontinued Operations — IFRS 5 / ASPE 3475 |
+| Green | Impairment — IAS 36 / ASPE 3063 |
+| Red | Foreign Currency — IAS 21 / ASPE 1651 |
+| Blue | Financial Instruments — IAS 32 / IFRS 9 / ASPE 3856 |
+| Teal | Inventory — IAS 2 / ASPE 3031 |
 | Black | General / cross-cutting (no single standard fits) |
+| Fuchsia | Audit & Assurance — CAS 200 / 315 / 320 / 330 / 500 / 700 |
+| Lime | Related Parties — ASPE 3840 |
+| Brown | Intangible Assets — IAS 38 / ASPE 3064 |
+| Gray | Income Taxes — IAS 12 / ASPE 3465 |
 
 ---
 
@@ -34,16 +36,16 @@ FORMAT — how to parse this file:
 
 ### 1. Contingent Gain
 
-**Colour:** Purple — ASPE 3290 / IAS 37
+**Colour:** Violet — ASPE 3290 / IAS 37
 
-**NEVER RECOGNIZED**
+**SAME FOR IFRS AND ASPE — NEVER RECOGNIZED**
 - Not even when it is likely
 - Disclose only when an inflow of economic benefits is likely (probable)
 - Recognize only once it is realized / virtually certain
 
 ### 2. Contingent Liabilities ASPE
 
-**Colour:** Purple — ASPE 3290
+**Colour:** Violet — ASPE 3290
 
 **DECISION TREE**
 - Likely? → Unlikely → nothing required
@@ -58,7 +60,7 @@ FORMAT — how to parse this file:
 
 ### 3. Contingent Liabilities (IFRS)
 
-**Colour:** Purple — IAS 37
+**Colour:** Violet — IAS 37
 
 **RECOGNIZE A PROVISION — ALL THREE REQUIRED**
 1. Present obligation from a past event
@@ -72,7 +74,7 @@ FORMAT — how to parse this file:
 
 ### 4. Measurement of contingent liabilities
 
-**Colour:** Purple — IAS 37
+**Colour:** Violet — IAS 37
 
 **BEST ESTIMATE**
 - Large population of items → expected value (probability-weighted average)
@@ -81,7 +83,7 @@ FORMAT — how to parse this file:
 
 ### 5. Contingent Assets
 
-**Colour:** Purple — IAS 37
+**Colour:** Violet — IAS 37
 
 **NEVER RECOGNIZED**
 - Disclose only when an inflow of economic benefits is probable
@@ -90,7 +92,7 @@ FORMAT — how to parse this file:
 
 ### 8. Warranty
 
-**Colour:** Purple — IAS 37 / IFRS 15
+**Colour:** Violet — IAS 37 / IFRS 15
 
 **ASSURANCE-TYPE**
 - Covers defects that existed at sale
@@ -102,7 +104,7 @@ FORMAT — how to parse this file:
 
 ### 61. Measurement of Onerous Contracts
 
-**Colour:** Purple — IAS 37
+**Colour:** Violet — IAS 37
 
 **MEASUREMENT — LOWER OF**
 - (1) Cost of fulfilling the contract — direct costs only (incremental costs + an allocation of other costs that relate directly to fulfilling it)
@@ -114,7 +116,7 @@ FORMAT — how to parse this file:
 
 ### 62. Onerous Contracts
 
-**Colour:** Purple — IAS 37
+**Colour:** Violet — IAS 37
 
 **DEFINITION**
 - Onerous = unavoidable costs of meeting the obligations EXCEED the economic benefits expected from it
@@ -157,10 +159,12 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — IAS 1 / Conceptual Framework
 
-**DEFINITION**
+**SAME FOR IFRS AND ASPE — DEFINITION**
 - PRESENT obligation arising from PAST events
 - Settlement expected to result in an OUTFLOW of resources embodying economic benefits
-- (ASPE 1510 deals with the presentation of current assets and current liabilities)
+
+**ASPE**
+- ASPE 1510 deals with the presentation of current assets and current liabilities
 
 ### 41. Cash Equivalent
 
@@ -189,9 +193,12 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — ASPE 3831 / IAS 16
 
+**SAME FOR IFRS AND ASPE**
 - Exchange of non-monetary assets between two parties
 - Measured at fair value when the transaction has commercial substance
-- ASPE 3831: fair value of the asset GIVEN UP is preferred when both fair values are known
+
+**ASPE 3831**
+- Fair value of the asset GIVEN UP is preferred when both fair values are known
 
 ### 71. Non reciprocal NMT
 
@@ -213,6 +220,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — General (AR)
 
+**SAME FOR IFRS AND ASPE**
 - Record the sale and the receivable at the FULL (gross) invoice amount
 - Example: $50,000 sale, terms 1/15, net 30
 
@@ -229,6 +237,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — General (AR)
 
+**SAME FOR IFRS AND ASPE**
 - Record the sale and the receivable NET of the discount
 - Example: $50,000 sale, terms 1/15, net 30
 
@@ -245,6 +254,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — General (AR)
 
+**SAME FOR IFRS AND ASPE**
 - Presented NET of the allowance for doubtful accounts (AFDA)
 - Carrying amount of AR is NOT affected by a write-off
 - No impact on net income when an AR is written off (the expense was recorded when the allowance was set up)
@@ -253,6 +263,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Black — General (AR)
 
+**SAME FOR IFRS AND ASPE**
 - Example: $150,000 sale, terms 1/10, net 30
 
 **AT SALE**
@@ -271,8 +282,9 @@ FORMAT — how to parse this file:
 
 ### 7. Loyalty Programs
 
-**Colour:** Red — IFRS 15 / ASPE 3400
+**Colour:** Pink — IFRS 15 / ASPE 3400
 
+**IFRS 15**
 - Loyalty points = a separate performance obligation
 - Allocate part of the transaction price to the points (relative standalone selling price)
 - Recognize that revenue when the points are redeemed or expire
@@ -282,7 +294,7 @@ FORMAT — how to parse this file:
 
 ### 14. Agent (Principal – Agent Arrangements)
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **AGENT**
 - Does NOT control the good or service before it is transferred to the customer
@@ -296,8 +308,9 @@ FORMAT — how to parse this file:
 
 ### 15. Principal-Agent Arrangements
 
-**Colour:** Red — ASPE 3400 / IFRS 15
+**Colour:** Pink — ASPE 3400 / IFRS 15
 
+**SAME FOR IFRS AND ASPE**
 - Revenue excludes amounts collected on behalf of third parties
 - Assess whether the entity is principal or agent
 
@@ -306,7 +319,7 @@ FORMAT — how to parse this file:
 
 ### 16. Bill & Hold Arrangements
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 - Entity bills the customer but keeps physical possession of the product
 - Revenue recognized when the CUSTOMER OBTAINS CONTROL — ALL of:
@@ -318,7 +331,7 @@ FORMAT — how to parse this file:
 
 ### 17. Long Term Contracts
 
-**Colour:** Red — ASPE 3400
+**Colour:** Pink — ASPE 3400
 
 **PERCENTAGE OF COMPLETION**
 - Performance consists of MORE THAN ONE act
@@ -330,7 +343,7 @@ FORMAT — how to parse this file:
 
 ### 18. Percentage of Completion Method
 
-**Colour:** Red — ASPE 3400
+**Colour:** Pink — ASPE 3400
 
 **% complete = costs incurred to date ÷ total estimated contract costs**
 **Revenue to recognize = % complete × total contract price − revenue recognized in prior periods**
@@ -338,7 +351,7 @@ FORMAT — how to parse this file:
 
 ### 19. Revenue ASPE
 
-**Colour:** Red — ASPE 3400
+**Colour:** Pink — ASPE 3400
 
 **RECOGNIZE ONLY WHEN ALL THREE ARE MET**
 1. Performance is achieved (risks and rewards have transferred to the buyer)
@@ -347,14 +360,14 @@ FORMAT — how to parse this file:
 
 ### 20. Upfront fees ASPE
 
-**Colour:** Red — ASPE 3400
+**Colour:** Pink — ASPE 3400
 
 - Part of a performance obligation → include it in revenue as that obligation is satisfied
 - Separate from any performance obligation → record it separately (defer and recognize as earned)
 
 ### 26. Contract Modification
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **SEPARATE CONTRACT WHEN BOTH ARE MET**
 1. The change adds DISTINCT goods or services
@@ -362,7 +375,7 @@ FORMAT — how to parse this file:
 
 ### 27. Variable Consideration
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **EXPECTED VALUE**
 - Probability-weighted range of possible outcomes
@@ -377,7 +390,7 @@ FORMAT — how to parse this file:
 
 ### 28. Revenue IFRS
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **THE 5-STEP MODEL**
 1. Identify the contract
@@ -388,7 +401,7 @@ FORMAT — how to parse this file:
 
 ### 29. Recording a Return
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **ON RETURN**
 - DR Refund liability / CR Cash (refund the customer)
@@ -400,7 +413,7 @@ FORMAT — how to parse this file:
 
 ### 30. Consignment
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
 **CONSIGNOR**
 - Keeps the goods as inventory
@@ -412,8 +425,9 @@ FORMAT — how to parse this file:
 
 ### 31. Commercial Substance
 
-**Colour:** Red — IFRS 15
+**Colour:** Pink — IFRS 15
 
+**SAME FOR IFRS AND ASPE**
 - A transaction has commercial substance when the risk, timing or amount of future cash flows is expected to change SIGNIFICANTLY
 - i.e. the cash-flow configuration of the asset received differs significantly from that of the asset given up, OR its entity-specific value differs significantly
 - Also the test for non-monetary exchanges (ASPE 3831 / IAS 16 / IAS 38) and for contract modifications
@@ -424,7 +438,9 @@ FORMAT — how to parse this file:
 
 ### 9. Financial Asset
 
-**Colour:** Blue — IFRS 9 / ASPE 3856
+**Colour:** Blue — IFRS 9
+
+**IFRS 9 ONLY**
 
 **AMORTISED COST** — both required
 - (1) Held in a business model whose objective is to collect contractual cash flows
@@ -443,6 +459,8 @@ FORMAT — how to parse this file:
 ### 10. Financial Instruments
 
 **Colour:** Blue — IAS 32 / ASPE 3856
+
+**SAME FOR IFRS AND ASPE**
 
 **DEFINITION**
 - Any contract that gives rise to a financial asset of one entity AND a financial liability OR equity instrument of another entity
@@ -467,6 +485,8 @@ FORMAT — how to parse this file:
 ### 99. Recovery of AR previously written off
 
 **Colour:** Blue — IFRS 9 / ASPE 3856
+
+**SAME FOR IFRS AND ASPE**
 
 **STEP 1 — REINSTATE THE RECEIVABLE**
 - DR Accounts receivable / CR Allowance for doubtful accounts
@@ -493,6 +513,8 @@ FORMAT — how to parse this file:
 
 **Colour:** Blue — IFRS 9 / ASPE 3856
 
+**SAME FOR IFRS AND ASPE**
+
 **RECORD THE ALLOWANCE** (when bad debts are expected)
 - DR Bad debt expense / CR Allowance for doubtful accounts (AFDA)
 
@@ -504,6 +526,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Blue — IFRS 9 / ASPE 3856
 
+**SAME FOR IFRS AND ASPE**
 - For a note receivable, each payment is split between interest and principal
 
 **AT EACH PAYMENT DATE**
@@ -513,15 +536,20 @@ FORMAT — how to parse this file:
 
 **Colour:** Blue — ASPE 3856
 
+**ASPE 3856**
 **Straight-line interest = total interest over the life of the note ÷ number of periods**
 **Total interest = total cash to be received over the note's life (face value + stated interest, if any) − present value at initial recognition**
 - For a non-interest-bearing note: total interest = face value − present value
-- ASPE 3856 permits the straight-line method; IFRS 9 requires the effective interest method
+- ASPE 3856 permits the straight-line method
+
+**IFRS 9**
+- Requires the effective interest method (straight-line NOT permitted)
 
 ### 110. Market Rate (N/R)
 
 **Colour:** Blue — IFRS 9 / ASPE 3856
 
+**SAME FOR IFRS AND ASPE**
 - Stated rate does NOT equal the market rate — or the note is non-interest-bearing
 - → initially record the note at its PRESENT VALUE, discounted using the MARKET rate
 
@@ -563,6 +591,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Orange — IFRS 5 / ASPE 3475
 
+**SAME FOR IFRS AND ASPE**
 - On classification as held for sale → measure at the LOWER of carrying value and fair value less costs to sell
 - No gain is recognized at initial classification
 - Depreciation STOPS
@@ -577,7 +606,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Orange — IFRS 5 / ASPE 3475
 
-**DEFINITION**
+**SAME FOR IFRS AND ASPE — DEFINITION**
 - A COMPONENT that has been disposed of or is classified as held for sale AND one of:
 
 1. Represents a separate major line of business or geographical area of operations; OR
@@ -590,6 +619,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Orange — IFRS 5 / ASPE 3475
 
+**SAME FOR IFRS AND ASPE**
 - Assets of the component, while classified as held for sale → measured at the LOWER of carrying value and fair value less costs to sell
 - If it is not a component → do not present it as a discontinued operation
 - Report the results of a discontinued operation, less applicable income taxes, as a separate element of income for the current and prior periods
@@ -600,14 +630,14 @@ FORMAT — how to parse this file:
 
 ### 22. Adverse Opinion
 
-**Colour:** Magenta — CAS 700 / CAS 705
+**Colour:** Fuchsia — CAS 700 / CAS 705
 
 - Issued when misstatements are BOTH material AND pervasive → financial statements misleading as a whole
 - Contrast: a qualified opinion is for misstatements that are material but NOT pervasive
 
 ### 49. Materiality
 
-**Colour:** Magenta — CAS 320
+**Colour:** Fuchsia — CAS 320
 
 **FOR-PROFIT**
 - 3–7% of net income before tax
@@ -623,14 +653,14 @@ FORMAT — how to parse this file:
 
 ### 58. Test of Controls
 
-**Colour:** Magenta — CAS 330
+**Colour:** Fuchsia — CAS 330
 
 - Tests whether the client's controls are operating effectively
 - The client says it has a control; the auditor tests whether that control is performed consistently and as designed
 
 ### 59. Combined Approach
 
-**Colour:** Magenta — CAS 330
+**Colour:** Fuchsia — CAS 330
 
 - Relies on internal controls
 - Auditor tests the controls; if they work → still does substantive testing but on a SMALLER sample
@@ -638,7 +668,7 @@ FORMAT — how to parse this file:
 
 ### 60. Substantive Approach
 
-**Colour:** Magenta — CAS 330
+**Colour:** Fuchsia — CAS 330
 
 - Substantive procedures only — sampling, tracing and confirming amounts to the general ledger
 - Not concerned with internal controls
@@ -646,7 +676,7 @@ FORMAT — how to parse this file:
 
 ### 63. Cutoff
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 **ASSERTION**
 - Were transactions recorded in the CORRECT period?
@@ -659,7 +689,7 @@ FORMAT — how to parse this file:
 
 ### 64. Completeness
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 **ASSERTION**
 - Concerned with UNDERSTATEMENTS — "C U Later Tracy!"
@@ -672,7 +702,7 @@ FORMAT — how to parse this file:
 
 ### 65. Existence
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 **ASSERTION**
 - Concerned with OVERSTATEMENTS
@@ -686,7 +716,7 @@ FORMAT — how to parse this file:
 
 ### 66. Rights & Obligation
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 - Applies only to BALANCE SHEET items
 
@@ -699,7 +729,7 @@ FORMAT — how to parse this file:
 
 ### 67. Accuracy Valuation Allocation
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 **ASSERTION**
 - Are items recorded at the APPROPRIATE amounts?
@@ -709,7 +739,7 @@ FORMAT — how to parse this file:
 
 ### 68. Balance Sheet Assertions
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 - EXISTENCE
 - COMPLETENESS
@@ -720,7 +750,7 @@ FORMAT — how to parse this file:
 
 ### 69. Income Statement Assertions
 
-**Colour:** Magenta — CAS 315
+**Colour:** Fuchsia — CAS 315
 
 - OCCURRENCE
 - COMPLETENESS
@@ -731,7 +761,7 @@ FORMAT — how to parse this file:
 
 ### 96. Going Concern
 
-**Colour:** Magenta — IAS 1 / CAS 570
+**Colour:** Fuchsia — IAS 1 / CAS 570
 
 **GOING CONCERN**
 - Entity expected to keep operating for the foreseeable future
@@ -748,7 +778,9 @@ FORMAT — how to parse this file:
 
 ### 25. Units of Depreciation Method
 
-**Colour:** Navy — IAS 16 / ASPE 3061
+**Colour:** Sky — IAS 16 / ASPE 3061
+
+**SAME FOR IFRS AND ASPE**
 
 **Depreciation per unit = (cost − residual value) ÷ estimated total units of production**
 **Depreciation expense = depreciation per unit × actual units produced**
@@ -756,7 +788,7 @@ FORMAT — how to parse this file:
 
 ### 50. Borrowing Costs
 
-**Colour:** Navy — IAS 23 / ASPE 3061
+**Colour:** Sky — IAS 23 / ASPE 3061
 
 | Framework | Borrowing costs directly attributable to a QUALIFYING ASSET (takes a substantial period to get ready for use or sale) |
 |---|---|
@@ -767,7 +799,9 @@ FORMAT — how to parse this file:
 
 ### 51. Amortization
 
-**Colour:** Navy — IAS 16 / ASPE 3061
+**Colour:** Sky — IAS 16 / ASPE 3061
+
+**SAME FOR IFRS AND ASPE**
 
 **Straight-line = (cost − residual value) ÷ useful life**
 - Other methods: declining balance and units of production
@@ -775,7 +809,7 @@ FORMAT — how to parse this file:
 
 ### 52. Bearer Plants
 
-**Colour:** Navy — IAS 16
+**Colour:** Sky — IAS 16
 
 **ALL THREE REQUIRED**
 1. Used in the production or supply of agricultural produce
@@ -787,7 +821,7 @@ FORMAT — how to parse this file:
 
 ### 53. Revaluation Model
 
-**Colour:** Navy — IAS 16
+**Colour:** Sky — IAS 16
 
 **REVALUATION UP (GAIN)**
 - Recognize in profit or loss up to the amount of any prior revaluation loss on that asset
@@ -799,7 +833,7 @@ FORMAT — how to parse this file:
 
 ### 82. PPE ASPE
 
-**Colour:** Navy — ASPE 3061
+**Colour:** Sky — ASPE 3061
 
 - PPE is measured at cost
 
@@ -810,7 +844,9 @@ FORMAT — how to parse this file:
 
 ### 83. PPE Costs
 
-**Colour:** Navy — IAS 16 / ASPE 3061
+**Colour:** Sky — IAS 16 / ASPE 3061
+
+**SAME FOR IFRS AND ASPE**
 
 **CAPITALIZE**
 - Delivery and handling
@@ -827,7 +863,9 @@ FORMAT — how to parse this file:
 
 ### 105. Double Declining Balance Method
 
-**Colour:** Navy — IAS 16 / ASPE 3061
+**Colour:** Sky — IAS 16 / ASPE 3061
+
+**SAME FOR IFRS AND ASPE**
 
 **DDB rate = (1 ÷ useful life) × 2**, applied to the BEGINNING net book value (not cost)
 - Do NOT subtract the residual value from cost at the start
@@ -892,7 +930,9 @@ FORMAT — how to parse this file:
 
 **ENTRY**
 - DR Accumulated impairment loss / CR Recovery of impairment loss (income)
-- Note: ASPE 3063 does NOT permit reversals
+
+**ASPE 3063**
+- Does NOT permit reversals
 
 ### 37. Impairment IFRS
 
@@ -973,7 +1013,7 @@ FORMAT — how to parse this file:
 
 ### 40. Related Parties
 
-**Colour:** Grey — ASPE 3840
+**Colour:** Lime — ASPE 3840
 
 - Related parties exist when one party can control or significantly influence the decisions of another
 
@@ -985,7 +1025,7 @@ FORMAT — how to parse this file:
 
 ### 42. Related Party Transaction @ carrying amount
 
-**Colour:** Grey — ASPE 3840
+**Colour:** Lime — ASPE 3840
 
 **CARRYING AMOUNT WHEN**
 - Non-monetary transaction that LACKS commercial substance — whatever the course of operations
@@ -1004,7 +1044,7 @@ FORMAT — how to parse this file:
 
 ### 43. Related Party Transactions @ exchange amount
 
-**Colour:** Grey — ASPE 3840
+**Colour:** Lime — ASPE 3840
 
 **EXCHANGE AMOUNT**
 - The consideration agreed by the related parties — not necessarily fair value
@@ -1025,7 +1065,7 @@ FORMAT — how to parse this file:
 
 ### 48. Non-Arms Length
 
-**Colour:** Grey — ASPE 3840
+**Colour:** Lime — ASPE 3840
 
 - A non-arm's length transaction is a transaction between related parties — people or entities that are not dealing at arm's length
 
@@ -1036,7 +1076,7 @@ FORMAT — how to parse this file:
 
 ### 57. RPT's @exchange amount
 
-**Colour:** Grey — ASPE 3840
+**Colour:** Lime — ASPE 3840
 
 - When a related party transaction is measured at the exchange amount → the difference between the carrying amount and the exchange amount is recognized as a gain or loss in income
 - Unless another Section requires alternative treatment
@@ -1048,6 +1088,8 @@ FORMAT — how to parse this file:
 ### 45. Recognition of Govt Grants
 
 **Colour:** Yellow — IAS 20 / ASPE 3800
+
+**SAME FOR IFRS AND ASPE**
 
 **RECOGNIZE ONLY WITH REASONABLE ASSURANCE THAT BOTH HOLD**
 1. The entity will comply with the conditions attached to the grant
@@ -1161,11 +1203,15 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
+
 **Gross margin % = (selling price − cost) ÷ selling price**
 
 ### 74. Inventory Markup %
 
 **Colour:** Teal — IAS 2 / ASPE 3031
+
+**SAME FOR IFRS AND ASPE**
 
 **Markup % = (selling price − cost) ÷ cost**
 
@@ -1173,12 +1219,15 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
 - First in, first out
 - In a period of RISING prices → lowest COGS → HIGHEST net income (ending inventory reflects the most recent, higher costs)
 
 ### 76. Weighted avg method
 
 **Colour:** Teal — IAS 2 / ASPE 3031
+
+**SAME FOR IFRS AND ASPE**
 
 **Average cost = (beginning inventory cost + cost of purchases to date) ÷ (beginning inventory quantity + purchase quantity)**
 - Periodic system: one average for the entire period
@@ -1189,6 +1238,8 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
+
 **Ending inventory UNDERSTATED → COGS overstated → net income UNDERSTATED (and vice versa)**
 - The error reverses in the next period: an understated ending inventory becomes an understated opening inventory, overstating next year's income
 
@@ -1196,6 +1247,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
 - Specific costs are assigned to individual items of inventory
 - Used when items are NOT interchangeable — unique, high-value items (e.g. cars, jewellery)
 - When items ARE interchangeable → use FIFO or weighted average
@@ -1204,6 +1256,8 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
+
 **COGS = opening inventory + purchases − ending inventory**
 - Cost of goods available for sale = opening inventory + purchases
 
@@ -1211,6 +1265,7 @@ FORMAT — how to parse this file:
 
 **Colour:** Teal — IAS 2 / ASPE 3031
 
+**SAME FOR IFRS AND ASPE**
 - Measured at the LOWER of cost and net realizable value (NRV)
 - If NRV is below cost → write the inventory down to NRV
 - A write-down can be reversed if NRV later recovers (under both IAS 2 and ASPE 3031)
@@ -1218,6 +1273,8 @@ FORMAT — how to parse this file:
 ### 81. Net Realizable Value (NRV)
 
 **Colour:** Teal — IAS 2 / ASPE 3031
+
+**SAME FOR IFRS AND ASPE**
 
 **NRV = estimated selling price − estimated costs of completion − estimated costs necessary to make the sale**
 
@@ -1227,7 +1284,7 @@ FORMAT — how to parse this file:
 
 ### 89. Non monetary items of fx TSCs (subsequent measurement)
 
-**Colour:** Pink — IAS 21
+**Colour:** Red — IAS 21
 
 - Non-monetary items (inventory, PPE, prepaid expenses, intangible assets) are measured at HISTORICAL COST
 - NOT retranslated at the closing rate → no gains or losses until derecognition
@@ -1235,7 +1292,7 @@ FORMAT — how to parse this file:
 
 ### 90. Monetary items subsequent measurement of fx TSCs
 
-**Colour:** Pink — IAS 21
+**Colour:** Red — IAS 21
 
 - Monetary items (cash, receivables, payables, loans) → translated at the CLOSING rate at the end of the reporting period
 - Exchange gains and losses recognized in PROFIT OR LOSS
@@ -1243,17 +1300,274 @@ FORMAT — how to parse this file:
 
 ### 91. Foreign Currency TSCs
 
-**Colour:** Pink — IAS 21 / ASPE 1651
+**Colour:** Red — IAS 21 / ASPE 1651
 
 - IAS 21 deals with the effects of changes in foreign exchange rates
 - ASPE 1651 is foreign currency translation
 
-**INITIAL MEASUREMENT**
+**INITIAL MEASUREMENT — SAME FOR IFRS AND ASPE**
 - Translate the foreign currency amount into CAD using the SPOT RATE at the date of the transaction
 
 ### 92. Non monetary items measure @ fv (for fx TSCs)
 
-**Colour:** Pink — IAS 21
+**Colour:** Red — IAS 21
 
 - A non-monetary item measured at fair value → translated using the exchange rate at the DATE THE FAIR VALUE WAS DETERMINED
 - If the related gain or loss is recognized in OCI → the exchange difference goes to OCI too
+
+---
+
+## Income Taxes — IAS 12 / ASPE 3465
+
+### 112. Business Income Deductions (Division B)
+
+**Colour:** Gray — Canadian tax (Division B)
+
+**FORMULA**
+
+**Accounting net income + add-backs − deductions = net income for tax purposes (Division B)**
+
+**DEDUCTIONS**
+
+- CCA (capital cost allowance) instead of accounting amortization
+- Legal fees incurred to earn income
+- Terminal losses
+- Accounting gain on disposal (taxable capital gain is added separately)
+- Beginning balance of reserves and contingent liabilities
+- Beginning warranty balance
+- Financing expenses, amortized over 5 years
+- Interest on bonds, to the extent legally payable in the year
+
+**SOURCE**
+
+- Canadian tax law, not the CPA Handbook
+
+### 113. Business Income Add-Backs (Division B)
+
+**Colour:** Gray — Canadian tax (Division B)
+
+**FORMULA**
+
+**Accounting net income − deductions + add-backs = net income for tax purposes (Division B)**
+
+**ADD BACK**
+
+- Unreasonable amounts
+- Any expense not incurred to earn business income
+- Income taxes, CRA interest and penalties, and tax instalments
+- Accounting amortization and pension expense
+- Accounting losses on disposal (taxable capital gain is included separately)
+- Recapture and warranty costs
+- Unpaid remuneration, for example bonuses not yet paid
+- 50% of meals and entertainment, and club or facility dues
+- Ending balance of reserves and contingent liabilities
+
+**SOURCE**
+
+- Canadian tax law, not the CPA Handbook
+
+### 114. Current Income Tax
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**DEFINITION**
+
+- Current tax = income taxes payable or recoverable for the period, based on taxable income
+
+**FORMULA**
+
+**Accounting income before tax ± permanent differences ± temporary differences = taxable income**
+
+**Current tax = taxable income × tax rate**
+
+**ENTRY**
+
+- DR Income tax expense, current
+- CR Income taxes payable
+
+**IFRS**
+
+- No method choice, current tax plus deferred tax
+
+**ASPE**
+
+- Accounting policy choice, taxes payable method or future income taxes method, ASPE 3465.03
+- Taxes payable method records only current tax, ASPE 3465.04
+
+**SAME FOR IFRS AND ASPE**
+
+- Current tax unpaid is a liability, overpaid is an asset
+- IAS 12.12 and ASPE 3465.05
+
+### 115. Permanent Differences
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**DEFINITION**
+
+- Differences that never reverse
+- Recognized for accounting purposes, never recognized for tax purposes, or the reverse
+
+**EXAMPLES**
+
+- Dividends received from a Canadian corporation
+- 50% of meals and entertainment
+- The non-taxable half of capital gains and losses
+- Golf and other social club membership dues
+- Life insurance proceeds received and premiums paid
+- Interest and penalties on tax
+
+**TRAP**
+
+- Permanent differences change current tax only
+- No deferred tax under IFRS and no future income tax under ASPE is recorded on a permanent difference
+
+### 116. Temporary Differences
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**DEFINITION**
+
+- Revenue or expense recognized in accounting income in a different period than in taxable income
+- IAS 12 measures it as carrying amount of an asset or liability minus its tax base
+
+**TAXABLE TEMPORARY DIFFERENCE**
+
+- Future taxable amounts when the carrying amount is recovered or settled
+- → Deferred tax liability
+
+**DEDUCTIBLE TEMPORARY DIFFERENCE**
+
+- Future deductible amounts when the carrying amount is recovered or settled
+- → Deferred tax asset, if future taxable profit is probable
+
+**EXAMPLES**
+
+- Depreciation versus CCA
+- Lawsuit accruals
+- Pension
+- Development costs
+- Warranty expense
+- Deferred revenue
+- Gains and losses on disposal
+
+**SAME FOR IFRS AND ASPE**
+
+- Temporary difference is carrying amount versus tax base or tax basis
+- IAS 12.5 and ASPE 3465.02
+
+**ASPE ONLY**
+
+- Temporary differences are recorded only under the future income taxes method
+- Taxes payable method records no future income tax asset or liability
+
+### 117. Loss Carrybacks
+
+**Colour:** Gray — IAS 12 / Canadian tax
+
+**RULE**
+
+- Non-capital losses can be carried back a maximum of 3 years
+- Carry the loss back before carrying it forward
+
+**CHOOSING THE YEAR**
+
+- To maximize recovery of taxes paid, carry back to the year within the 3 years with the highest tax rate
+
+**ENTRY**
+
+- DR Income tax receivable
+- CR Current income tax expense, recovery
+
+**SOURCE**
+
+- Benefit recognized as an asset in the period the loss occurs
+- Same for IFRS and ASPE, IAS 12.13 and IAS 12.14, ASPE 3465.06 and ASPE 3465.07
+- The 3-year carryback period is Canadian tax law, not the Handbook
+
+### 118. Corporate Taxable Income
+
+**Colour:** Gray — Canadian tax (Division B and C)
+
+**STEP 1, NET INCOME FOR TAX PURPOSES (DIVISION B)**
+
+- Accounting net income before tax
+- + Dividends from investments
+- − Equity income
+- − Accounting gain on a sale
+- + Taxable capital gain
+- = Net income for tax purposes
+
+**STEP 2, TAXABLE INCOME**
+
+- Net income for tax purposes
+- − Division C deductions
+- = Taxable income
+
+**TRAP**
+
+- Start from income before tax, or add current and deferred income tax expense back to after-tax income
+- Do not do both
+
+**SOURCE**
+
+- Canadian tax law, not the CPA Handbook
+
+### 119. Division C Deductions
+
+**Colour:** Gray — Canadian tax (Division C)
+
+**FORMULA**
+
+**Division B income, net income for tax purposes, − Division C deductions = taxable income for corporations**
+
+**DIVISION C DEDUCTIONS**
+
+- Charitable donations
+- Dividends from Canadian corporations
+- Net capital loss carryovers
+- Non-capital loss carryovers
+
+**SOURCE**
+
+- Canadian tax law, not the CPA Handbook
+
+### 120. Deferred Income Tax
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**RULE**
+
+- Deferred taxes are recorded on temporary differences
+
+**DEFERRED TAX LIABILITY**
+
+- Taxable temporary differences
+- Income taxes payable in future periods
+
+**DEFERRED TAX ASSET**
+
+- Deductible temporary differences
+- Carryforward of unused tax losses and unused tax credits
+- Recognized only to the extent future taxable profit is probable
+
+**MEASUREMENT**
+
+- Tax rates enacted or substantively enacted by the reporting date
+- Never discounted
+
+**IFRS**
+
+- Called deferred tax asset and deferred tax liability
+- Asset recognized when future taxable profit is probable, IAS 12.24 and IAS 12.34
+
+**ASPE**
+
+- Called future income tax asset and future income tax liability
+- Recorded only under the future income taxes method, never under the taxes payable method, ASPE 3465.03 and ASPE 3465.04
+- Asset recognized only to the amount more likely than not to be realized, meaning greater than 50 percent, ASPE 3465.02 and ASPE 3465.22
+
+**SAME FOR IFRS AND ASPE**
+
+- Measured at enacted or substantively enacted rates, IAS 12.47 and ASPE 3465.51
+- Never discounted, IAS 12.53 and ASPE 3465.52

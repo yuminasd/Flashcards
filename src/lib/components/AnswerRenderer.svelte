@@ -23,6 +23,21 @@
     if (last < text.length) out.push({ kind: 'text', value: text.slice(last) });
     return out;
   }
+  function subheaderStyle(title: string): string {
+    if (title.startsWith('SAME FOR IFRS AND ASPE')) {
+      return 'background-color: rgba(16, 185, 129, 0.18); color: #6ee7b7;';
+    }
+    if (title.startsWith('IFRS')) {
+      return 'background-color: rgba(56, 189, 248, 0.18); color: #7dd3fc;';
+    }
+    if (title.startsWith('ASPE')) {
+      return 'background-color: rgba(167, 139, 250, 0.2); color: #ddd6fe;';
+    }
+    if (title === 'TRAP') {
+      return 'background-color: rgba(244, 63, 94, 0.22); color: #fda4af;';
+    }
+    return `background-color: ${accent}24; color: ${accent};`;
+  }
 </script>
 
 {#snippet inlineText(text: string)}
@@ -53,7 +68,7 @@
         <div class="flex flex-wrap items-baseline gap-2">
           <span
             class="inline-block rounded-md px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider"
-            style="background-color: {accent}24; color: {accent}"
+            style={subheaderStyle(block.title)}
           >
             {block.title}
           </span>

@@ -75,7 +75,8 @@ export function parseFlashcardsMarkdown(md: string): ParsedFlashcardsData {
       if (trimmed.startsWith('|') && !trimmed.startsWith('|---')) {
         const cols = trimmed.split('|').slice(1, -1).map((c) => c.trim());
         if (cols.length >= 2 && cols[0].toLowerCase() !== 'colour') {
-          legend.push({ colour: cols[0], topic: cols[1] });
+          const cleanTopic = cols[1].replace(/\s*\(pookie[^)]*\)\s*$/i, '').trim();
+          legend.push({ colour: cols[0], topic: cleanTopic });
         }
       }
       continue;
