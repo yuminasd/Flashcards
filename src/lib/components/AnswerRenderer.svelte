@@ -1,15 +1,17 @@
 <script lang="ts">
   import { parseAnswerBlocks } from '$lib/data/parseFlashcards';
+  import { X, ZoomIn } from 'lucide-svelte';
 
   let { answer, accent }: { answer: string; accent: string } = $props();
 
   const blocks = $derived(parseAnswerBlocks(answer));
+  let zoomedImage = $state<{ src: string; alt: string } | null>(null);
 
-  type Segment = { kind: 'bold' | 'arrow' | 'drcr' | 'text'; value: string };
+  type Segment = { kind: 'bold' | 'arrow' | 'drcr' | 'warn' | 'text'; value: string };
 
   function tokenizeInline(text: string): Segment[] {
     const out: Segment[] = [];
-    const regex = /(\*\*[^*]+\*\*|→|\b(?:DR|CR)\b)/g;
+    const regex = /(\*\*[^*]+\*\*|→|⚠|\b(?:DR|CR)\b)/g;
     let last = 0;
     for (const match of text.matchAll(regex)) {
       const idx = match.index ?? 0;
@@ -17,6 +19,7 @@
       const token = match[0];
       if (token.startsWith('**')) out.push({ kind: 'bold', value: token.slice(2, -2) });
       else if (token === '→') out.push({ kind: 'arrow', value: '→' });
+      else if (token === '⚠') out.push({ kind: 'warn', value: '⚠' });
       else out.push({ kind: 'drcr', value: token });
       last = idx + token.length;
     }
@@ -46,6 +49,12 @@
       <strong class="font-bold text-white">{seg.value}</strong>
     {:else if seg.kind === 'arrow'}
       <span class="mx-0.5 font-bold" style="color: {accent}">→</span>
+    {:else if seg.kind === 'warn'}
+      <span
+        class="mr-1 inline-block rounded bg-amber-500/20 px-1.5 py-0.5 text-[11px] font-bold text-amber-300"
+      >
+        ⚠
+      </span>
     {:else if seg.kind === 'drcr'}
       <span
         class="inline-block rounded px-1.5 py-0.5 text-[11px] font-bold tracking-wide {seg.value ===
@@ -93,6 +102,25 @@
         {/if}
         {@render inlineText(block.text)}
       </div>
+    {:else if block.type === 'image'}
+      <button
+        type="button"
+        onclick={() => (zoomedImage = { src: block.src, alt: block.alt })}
+        class="group relative w-full overflow-hidden rounded-xl border border-white/20 bg-white p-1.5 shadow-md transition-transform active:scale-[0.99]"
+      >
+        <img
+          src={block.src}
+          alt={block.alt}
+          class="h-auto w-full rounded-lg object-contain"
+          loading="lazy"
+        />
+        <span
+          class="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-[#292524]/80 px-2 py-1 text-[10px] font-semibold text-white backdrop-blur-sm"
+        >
+          <ZoomIn class="h-3 w-3" />
+          Tap to zoom
+        </span>
+      </button>
     {:else if block.type === 'table'}
       <div class="overflow-hidden rounded-xl border border-white/15 bg-white/[0.04]">
         <table class="w-full border-collapse text-left text-[13px]">
@@ -173,3 +201,30 @@
     {/if}
   {/each}
 </div>
+
+{#if zoomedImage}
+  <div
+    role="dialog"
+    aria-modal="true"
+    aria-label={zoomedImage.alt || 'Diagram preview'}
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-3 backdrop-blur-sm"
+  >
+    <button
+      type="button"
+      aria-label="Close diagram preview"
+      onclick={() => (zoomedImage = null)}
+      class="absolute inset-0 h-full w-full cursor-zoom-out"
+    ></button>
+    <div class="relative z-10 max-h-[90dvh] w-full max-w-[92vw] overflow-auto rounded-2xl bg-white p-2 shadow-2xl">
+      <button
+        type="button"
+        aria-label="Close"
+        onclick={() => (zoomedImage = null)}
+        class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-[#292524]/85 text-white shadow"
+      >
+        <X class="h-4 w-4" />
+      </button>
+      <img src={zoomedImage.src} alt={zoomedImage.alt} class="h-auto w-full rounded-xl" />
+    </div>
+  </div>
+{/if}

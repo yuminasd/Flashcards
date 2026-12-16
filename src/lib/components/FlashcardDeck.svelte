@@ -49,6 +49,11 @@
 
   const chapters = $derived.by(() => Array.from(new Set(initialCards.map((c) => c.chapter))));
 
+  const extraChapters = $derived.by(() => {
+    const legendTopics = new Set(legend.map((l) => l.topic));
+    return chapters.filter((ch) => !legendTopics.has(ch));
+  });
+
   const cardsByChapter = $derived.by(() => {
     const map = new Map<string, Flashcard[]>();
     for (const card of initialCards) {
@@ -527,6 +532,82 @@
                 {/if}
               </div>
             {/each}
+            {#each extraChapters as chapter}
+              {@const isSelected = selectedChapter === chapter}
+              {@const isExpanded = expandedChapter === chapter}
+              {@const chapterCards = cardsByChapter.get(chapter) ?? []}
+              {@const chapterUnderstood = chapterCards.filter((c) => ratings[c.id] === 'understood').length}
+              <div
+                class="overflow-hidden rounded-xl transition-colors {isSelected
+                  ? 'bg-white/15 ring-1 ring-white/25'
+                  : 'bg-white/[0.04]'}"
+              >
+                <div class="flex items-center gap-1.5 pr-2">
+                  <button
+                    type="button"
+                    onclick={() => toggleChapterExpand(chapter)}
+                    class="flex min-w-0 flex-1 items-center gap-2.5 px-2.5 py-2 text-left transition-colors hover:bg-white/[0.05]"
+                  >
+                    <div
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10 text-[10px] font-bold text-white ring-1 ring-white/20"
+                    >
+                      Mix
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center gap-1.5 text-xs font-bold text-white">
+                        <span>Mixed Topics</span>
+                        <span class="ml-auto shrink-0 text-[10px] font-semibold text-white/55">
+                          {chapterUnderstood}/{chapterCards.length}
+                        </span>
+                      </div>
+                      <p class="truncate text-[11px] text-white/65">{chapter}</p>
+                    </div>
+                    <ChevronRight
+                      class="h-4 w-4 shrink-0 text-white/50 transition-transform duration-200 {isExpanded ? 'rotate-90' : ''}"
+                    />
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick={() => selectChapter(isSelected ? 'ALL' : chapter)}
+                    class="shrink-0 rounded-lg px-2 py-1 text-[10px] font-bold uppercase tracking-wide transition-colors {isSelected
+                      ? 'bg-[#10b981] text-white'
+                      : 'bg-white/10 text-white/75 hover:bg-white/20'}"
+                  >
+                    {isSelected ? 'Active' : 'Study'}
+                  </button>
+                </div>
+
+                {#if isExpanded && chapterCards.length > 0}
+                  <div class="space-y-1 border-t border-white/10 bg-black/20 px-2.5 py-2">
+                    {#each chapterCards as c}
+                      {@const r = ratings[c.id]}
+                      <button
+                        type="button"
+                        onclick={() => jumpToCard(chapter, c.id)}
+                        class="flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-xs transition-colors {currentCard?.id === c.id
+                          ? 'bg-white/15 font-semibold text-white'
+                          : 'text-white/80 hover:bg-white/10'}"
+                      >
+                        <span class="w-6 shrink-0 text-[11px] font-bold text-white/45">#{c.id}</span>
+                        <span class="min-w-0 flex-1 truncate">{c.question}</span>
+                        {#if r === 'understood'}
+                          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#10b981]/20 text-[#34d399]" title="Understood">
+                            <Check class="h-3 w-3" />
+                          </span>
+                        {:else if r === 'review'}
+                          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-amber-300" title="Need Review">
+                            <RotateCw class="h-3 w-3" />
+                          </span>
+                        {:else}
+                          <span class="h-2 w-2 shrink-0 rounded-full bg-white/20"></span>
+                        {/if}
+                      </button>
+                    {/each}
+                  </div>
+                {/if}
+              </div>
+            {/each}
           </div>
         </div>
       {/if}
@@ -576,10 +657,18 @@
             class="flex items-center justify-center rounded-full bg-white/40 p-5 shadow-inner transition-transform duration-300 ease-out {circleTransformClass}"
           >
             <div
-              class="flex h-36 w-36 items-center justify-center rounded-full shadow-lg ring-4 ring-white/40"
+              class="flex h-36 w-36 items-center justify-center rounded-full shadow-lg ring-4 {theme.circleColor ===
+              '#ffffff'
+                ? 'ring-slate-400/50'
+                : 'ring-white/40'}"
               style="background-color: {theme.circleColor}"
             >
-              <span class="font-display text-xl tracking-wide text-white drop-shadow-sm">
+              <span
+                class="font-display text-xl tracking-wide drop-shadow-sm {theme.circleColor ===
+                '#ffffff'
+                  ? 'text-[#292524]'
+                  : 'text-white'}"
+              >
                 {theme.colourName}
               </span>
             </div>

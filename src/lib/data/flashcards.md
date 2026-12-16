@@ -1,12 +1,13 @@
-# CPA Core 1 — Flashcards (120 cards)
+# CPA Core 1 — Flashcards (174 cards)
 
 <!--
 FORMAT — how to parse this file:
-- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–120) within each chapter.
+- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–174) within each chapter.
 - H3 (### <id>. <Title>) = one card. The line directly under it is "**Colour:** <colour> — <standard>".
 - Body lines: "**SUB-HEADER**" on its own line opens a labelled section; "- " = one idea per line;
   "1. " = an ordered step; "| ... |" = a comparison table; "→" = a decision flow or cause→effect.
 - Journal entries are bullets starting with "DR" / "CR". Formulas are bold lines of their own.
+- Images: a Markdown image line with alt text and a relative path like images/005-contingent-asset.jpg inside a card body, with the file in the images/ folder beside this file. Paths are always relative, never absolute or a URL.
 - Framework labels: "**SAME FOR IFRS AND ASPE**" = rule identical under both; "**IFRS**"/"**ASPE**" sub-headers = framework-specific rules; "**IFRS ONLY**"/"**ASPE ONLY**" = applies to one framework only.
 - A single short line = a single short definition. No prose paragraphs longer than one line.
 -->
@@ -29,6 +30,8 @@ FORMAT — how to parse this file:
 | Lime | Related Parties — ASPE 3840 |
 | Brown | Intangible Assets — IAS 38 / ASPE 3064 |
 | Gray | Income Taxes — IAS 12 / ASPE 3465 |
+| Indigo | Leases — IFRS 16 / ASPE 3065 |
+| White | Investments, Associates & Joint Arrangements — IAS 28 / 40, IFRS 11, ASPE 3051 |
 
 ---
 
@@ -62,6 +65,8 @@ FORMAT — how to parse this file:
 
 **Colour:** Violet — IAS 37
 
+![Contingent liability decision tree, probable and measurable to record a provision, possible to disclose under IFRS](/images/003-contingent-liabilities-ifrs.jpg)
+
 **RECOGNIZE A PROVISION — ALL THREE REQUIRED**
 1. Present obligation from a past event
 2. Probable outflow of resources (more likely than not, >50%)
@@ -84,6 +89,8 @@ FORMAT — how to parse this file:
 ### 5. Contingent Assets
 
 **Colour:** Violet — IAS 37
+
+![Contingent asset decision tree, virtually certain and measurable to record, probable gain to disclose](/images/005-contingent-asset.jpg)
 
 **NEVER RECOGNIZED**
 - Disclose only when an inflow of economic benefits is probable
@@ -140,6 +147,7 @@ FORMAT — how to parse this file:
 
 - Arises when the board of directors declares a dividend but has not yet paid it
 - At the declaration date the obligation exists → recognize dividends payable
+- ⚠ Declared AFTER reporting period → NO liability at period-end (IAS 10.12), disclose in notes only
 
 **ENTRY**
 - DR Retained earnings / CR Dividends payable
@@ -198,14 +206,15 @@ FORMAT — how to parse this file:
 - Measured at fair value when the transaction has commercial substance
 
 **ASPE 3831**
-- Fair value of the asset GIVEN UP is preferred when both fair values are known
+- Measure at the MORE RELIABLY MEASURABLE of fair value given up and fair value received (ASPE 3831.06)
 
 ### 71. Non reciprocal NMT
 
 **Colour:** Black — ASPE 3831
 
 - One-sided transfer of a non-monetary asset (no asset is given in exchange)
-- Recognized at CARRYING VALUE
+- Generally fair value under ASPE 3831.06
+- ⚠ Exception: non-reciprocal transfer to owners (spin-off/restructuring/liquidation) → CARRYING AMOUNT, no gain/loss (3831.14)
 
 ### 72. Non monetary TSCs
 
@@ -214,7 +223,7 @@ FORMAT — how to parse this file:
 | Framework | When both fair values are known |
 |---|---|
 | IFRS | Use the fair value of the ASSET RECEIVED (if it can be reliably measured; otherwise use the fair value of the asset given up) |
-| ASPE 3831 | The fair value of the asset GIVEN UP receives preference |
+| ASPE 3831 | Use the MORE RELIABLY MEASURABLE fair value, given up or received |
 
 ### 102. Gross Method (AR discounts)
 
@@ -1015,6 +1024,8 @@ FORMAT — how to parse this file:
 
 **Colour:** Lime — ASPE 3840
 
+![Related party transaction decision tree under ASPE 3840, carrying amount versus exchange amount](/images/040-related-party-transactions.jpg)
+
 - Related parties exist when one party can control or significantly influence the decisions of another
 
 **INCLUDES**
@@ -1571,3 +1582,557 @@ FORMAT — how to parse this file:
 
 - Measured at enacted or substantively enacted rates, IAS 12.47 and ASPE 3465.51
 - Never discounted, IAS 12.53 and ASPE 3465.52
+
+---
+
+## Leases — IFRS 16 / ASPE 3065
+
+### 121. Types of Leases — ASPE
+
+**Colour:** Indigo — ASPE 3065
+
+**ASPE ONLY — CLASSIFY FIRST**
+- **CAPITAL LEASE** → record leased asset + lease liability
+- Discount rate → lower of implicit rate and incremental borrowing rate
+- **OPERATING LEASE** → no asset/liability → expense payments straight-line
+
+### 122. Leases — IFRS vs ASPE Difference
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**ASPE 3065**
+- Lessee → operating OR capital
+- Lessor → operating, direct financing, or sales-type
+**IFRS 16**
+- Lessee → capitalize ALL leases → ROU asset + lease liability
+- Exceptions only → short-term (≤12 months) and low-value assets
+- Lessor → operating OR finance
+
+### 123. Leases for Lessees — ASPE Criteria
+
+**Colour:** Indigo — ASPE 3065
+
+**ASPE ONLY — ANY ONE MET → CAPITAL**
+1. Title transfers to lessee by end of lease
+2. Lease term ≥ 75% of asset's useful life
+3. PV of minimum lease payments ≥ 90% of fair value
+- None met → **OPERATING**
+
+### 124. Leases for Lessee — IFRS
+
+**Colour:** Indigo — IFRS 16
+
+**IFRS ONLY**
+- All leases capitalized → **ROU asset + lease liability**
+- Discount rate → implicit rate if readily determinable, otherwise incremental borrowing rate
+**CONTAINS A LEASE?**
+- Identified asset? → Right to obtain substantially all benefits? → Right to direct use?
+- Yes to all → lease
+
+### 125. Lease Lessee Initial Measurement — IFRS
+
+**Colour:** Indigo — IFRS 16
+
+**IFRS ONLY — AT COMMENCEMENT DATE**
+**ROU asset cost = PV of lease liability + payments made at/before commencement − lease incentives + initial direct costs + estimated dismantling/restoration costs**
+- DR ROU asset
+- CR Lease liability
+- CR Cash (payments already made)
+
+### 126. PV of Lease Liability
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**FORMULA**
+**Lease liability = PV of lease payments not yet paid**
+- PMT → fixed lease payments (+ BPO if reasonably certain to exercise)
+- FV → expected amount payable under residual value guarantee (IFRS) / guaranteed residual (ASPE)
+- Rate → implicit rate if known, otherwise incremental borrowing rate
+- N → lease term
+
+### 127. Lease and Non-Lease Components
+
+**Colour:** Indigo — IFRS 16
+
+**SPLIT THE CONTRACT**
+- **LEASE COMPONENT** → right to use an identified asset (photocopier itself)
+- **NON-LEASE COMPONENT** → service (photocopier maintenance agreement)
+- Allocate consideration by relative stand-alone prices
+- Practical expedient → lessee may elect not to separate, by class of asset
+
+### 128. Bargain Purchase Option (BPO)
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**DEFINITION**
+- Option to buy the leased asset at end of term at a price expected to be well below fair value
+- ⚠ Having a purchase option does **NOT** automatically make it a bargain
+- BPO ≠ residual value guarantee
+- Reasonably certain to exercise → include BPO price in lease liability
+
+### 129. Short-Term and Low-Value Leases
+
+**Colour:** Indigo — IFRS 16
+
+**IFRS ONLY — RECOGNITION EXEMPTIONS**
+- **SHORT-TERM** → lease term ≤ 12 months
+- **LOW-VALUE** → underlying asset is low value when new (separate test)
+- Either elected → expense payments straight-line
+- DR Rent expense
+- CR Cash / Lease payable
+
+### 130. ROU Asset Depreciation
+
+**Colour:** Indigo — IFRS 16
+
+**DECISION FLOW**
+- Ownership transfers OR BPO reasonably certain → depreciate over **useful life**
+- Otherwise → depreciate over **shorter of lease term and useful life**
+- Residual value deducted only if lessee will own / benefit from it
+
+### 131. Lease Subsequent Measurement
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**EACH PERIOD — TWO ENTRIES**
+- DR Depreciation expense
+- CR Accumulated depreciation — ROU asset
+- DR Interest expense = opening lease liability × discount rate
+- CR Lease liability
+- Payment → DR Lease liability / CR Cash
+
+### 132. Presentation of Leases by Lessors
+
+**Colour:** Indigo — IFRS 16
+
+**OPERATING LEASE — LESSOR**
+- Asset stays on lessor's statement of financial position
+- Presented according to nature of asset → e.g. as PPE
+- Lease income → straight-line over lease term
+
+### 133. Derecognition of a Lease — No Guaranteed Residual
+
+**Colour:** Indigo — IFRS 16
+
+**ASSET RETURNS TO LESSOR**
+- ROU asset fully depreciated by end of term
+- DR Accumulated depreciation
+- CR ROU asset
+- Lease liability already $0 → no gain/loss
+
+### 134. Derecognition of a Lease — Guaranteed Residual Value
+
+**Colour:** Indigo — IFRS 16
+
+**ASSET RETURNS, VALUE GUARANTEED**
+- DR Accumulated depreciation
+- CR ROU asset
+- If asset value < guaranteed amount → lessee pays shortfall
+- DR Lease liability
+- DR/CR Gain or loss on derecognition (difference)
+- CR Cash
+
+### 135. Ownership Transferred to Lessee — Summary
+
+**Colour:** Indigo — IFRS 16
+
+**DECISION DIAGRAM**
+- Automatic transfer, no BPO → liability $0 → transfer ROU to PPE, no gain/loss
+- BPO exists + exercised → pay BPO (DR Lease liability / CR Cash) → transfer ROU to PPE, no gain/loss
+- BPO exists + NOT exercised → derecognize ROU and liability → gain/loss recognized
+- Transfer entry → DR PPE + DR Accumulated depreciation / CR ROU asset
+
+### 136. Sale-Leaseback Transactions
+
+**Colour:** Indigo — IFRS 16
+
+**DEFINITION**
+- Entity sells an asset, then leases it back to keep using it
+- Co. A owns building → sells to Co. B → rents building back from Co. B
+
+### 137. Recognizing a Sale-Leaseback
+
+**Colour:** Indigo — IFRS 16 / IFRS 15
+
+**STEP 1 — DID A SALE OCCUR? (IFRS 15)**
+- Control transferred to buyer-lessor → sale + leaseback
+- No control transfer → **LOAN**, asset stays on seller-lessee books
+**STEP 2 — GAIN**
+- Recognize gain only on rights transferred to buyer-lessor
+- Gain on rights retained → deferred in ROU asset measurement
+
+---
+
+## Investments, Associates & Joint Arrangements — IAS 28 / 40, IFRS 11, ASPE 3051
+
+### 138. Investment Property
+
+**Colour:** White — IAS 40 / ASPE 3061
+
+**IFRS — IAS 40**
+- Land/building held to earn rentals and/or capital appreciation
+- NOT owner-occupied, NOT held for sale in ordinary course
+**ASPE**
+- No investment property category → treat as PPE under ASPE 3061
+
+### 139. Investment Property — Fair Value Model
+
+**Colour:** White — IAS 40
+
+**IFRS ONLY**
+- Measure at fair value each reporting date
+- Gains/losses → profit or loss
+- **NO depreciation**
+- If fair value cannot be reliably determined → cost model for that property
+**ON SALE**
+- DR Cash (proceeds)
+- CR Investment property (carrying amount)
+- CR/DR Gain or loss (difference)
+
+### 140. Investment Property — Cost Model
+
+**Colour:** White — IAS 40 / IAS 16
+
+**IFRS ONLY**
+- Record like PPE under IAS 16 → cost less depreciation and impairment
+- Fair value still disclosed
+**ON SALE**
+- DR Cash
+- DR Accumulated depreciation
+- CR Investment property
+- CR/DR Gain or loss
+
+### 141. Equity Investments under ASPE
+
+**Colour:** White — ASPE 3856
+
+**ASPE ONLY**
+- Quoted in active market → **fair value**, changes in net income
+- Not quoted → **cost less impairment**
+- Cost investments → no subsequent remeasurement unless impaired
+
+### 142. ASPE Investment Journal Entry — Premium Bond
+
+**Colour:** White — ASPE 3856
+
+**EXAMPLE — $50,000 bond, 4%, 5 years, bought $51,129**
+- DR Investment 51,129 / CR Cash 51,129
+**EACH YEAR (straight-line premium amortization)**
+**Premium amortization = (51,129 − 50,000) / 5 = $226**
+- DR Cash 2,000 (50,000 × 4%)
+- CR Interest revenue 1,774
+- CR Investment 226
+
+### 143. Reclassifying Passive Investments
+
+**Colour:** White — IFRS 9
+
+**IFRS ONLY**
+- Reclassify only when business model for managing assets changes
+- Change must be demonstrable to external parties
+- ⚠ Only **debt** investments can be reclassified
+- Equity FVOCI election is irrevocable — never reclassified
+
+### 144. Amortized Cost / FVPL / FVOCI — Measurement Map
+
+**Colour:** Blue — IFRS 9 / ASPE 3856
+
+**IFRS 9 — DEBT**
+- **AMORTIZED COST** → hold to collect + SPPI
+- **FVOCI** → hold to collect AND sell + SPPI
+- **FVPL** → everything else, held for trading, derivatives
+**IFRS 9 — EQUITY**
+- Default FVPL; may elect FVOCI at initial recognition (irrevocable, not held for trading)
+**ASPE 3856**
+- No FVOCI, no SPPI test
+
+### 145. Investments — Initial Measurement and Transaction Costs
+
+**Colour:** Blue — IFRS 9 / ASPE 3856
+
+**TRANSACTION COSTS**
+- **FVPL** → expense transaction costs immediately
+- **Amortized cost / FVOCI** → include transaction costs in initial carrying amount
+- DR Investment (price + costs) / CR Cash
+- FVPL → DR Investment (price) + DR Transaction expense / CR Cash
+
+### 146. FVOCI — Subsequent Measurement and Disposal
+
+**Colour:** Blue — IFRS 9
+
+**IFRS ONLY**
+- **DEBT FVOCI** → on disposal, cumulative OCI gain/loss recycles → profit or loss
+- **EQUITY FVOCI** → on disposal, cumulative gain/loss transfers within equity → retained earnings
+- ⚠ Equity FVOCI gains **NEVER** hit profit or loss
+
+### 147. Purchased Investment — Present Value
+
+**Colour:** Blue — IFRS 9 / ASPE 3856
+
+**CALCULATOR SETUP**
+- Rate → market/discount rate (for PV); coupon rate only calculates cash interest
+- N → number of periods
+- FV → face value (+)
+- PMT → FV × coupon rate (+)
+**PV = PV(rate, N, PMT, FV)**
+
+### 148. Significant Influence
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**SAME IDEA BOTH FRAMEWORKS**
+- Power to participate in financial/operating policy decisions
+- NOT control, NOT joint control
+- Presumed at **20%–50%** of voting shares (rebuttable)
+- Board representation, material transactions, interchange of personnel → evidence
+
+### 149. Investment in Associates — IFRS Equity Method
+
+**Colour:** White — IAS 28
+
+**IFRS ONLY — EQUITY METHOD REQUIRED**
+- Initially at cost
+- **+ share of associate profit/loss** → equity income
+- **− dividends received** → reduces investment, NOT income
+- − impairment losses
+
+### 150. Investments in Associates — ASPE Choice
+
+**Colour:** White — ASPE 3051
+
+**ASPE ONLY — POLICY CHOICE**
+- Significant influence → **equity method OR cost method**
+- ⚠ BUT if shares quoted in active market → **equity method OR fair value** (not cost)
+
+### 151. Equity Income — Formula
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**FORMULA**
+**Equity income = (associate net income × ownership %) ± FV differential amortization + realized intercompany profit (prior year) − unrealized intercompany profit (current year)**
+- DR Investment in associate
+- CR Equity income
+- Loss → reverse entry
+
+### 152. Acquisition Differential
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**FORMULA**
+**Acquisition differential = purchase price (incl. transaction costs) − (associate net assets book value × ownership %)**
+- Allocate to FV differentials (FV − BV of identifiable net assets × %)
+- Remainder → **goodwill embedded in investment** (not shown separately, not amortized)
+- DR Investment in associate / CR Cash
+
+### 153. Intercompany Transactions with Associates
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**UNREALIZED PROFIT ELIMINATION**
+**Unrealized profit = ending inventory from intercompany sale × gross profit % × ownership %**
+- Current year unrealized → subtract from equity income
+- Prior year, now realized → add back to equity income
+
+### 154. Associate Subsequent Measurement — Journal Entries
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**RECORD SHARE OF INCOME**
+- DR Investment in associate (% × net income)
+- CR Equity income
+**RECORD DIVIDENDS**
+- DR Cash (% × dividends paid)
+- CR Investment in associate
+- ⚠ Dividends are return OF investment, not income
+
+### 155. Downsizing — Change in Ownership Interest
+
+**Colour:** White — IAS 28 / ASPE 3051
+
+**SELLING PART OF ASSOCIATE**
+- DR Cash (sale proceeds)
+- CR Investment in associate (carrying amount × % sold / original %)
+- CR/DR Gain or loss on sale (difference)
+- Ownership ↑ → investment ↑; ownership ↓ → investment ↓
+
+### 156. Joint Arrangement — Joint Operation vs Joint Venture
+
+**Colour:** White — IFRS 11
+
+**IFRS ONLY**
+- **JOINT OPERATION** → rights to share of **assets and liabilities** → record your share line by line
+- **JOINT VENTURE** → rights to share of **net assets/equity** → equity method
+- Example JV profit $50,000, 50% interest → DR Investment in JV 25,000 / CR Equity income 25,000
+
+### 157. Separate Vehicles — Joint Arrangements
+
+**Colour:** White — IFRS 11
+
+**IFRS ONLY**
+- Separate vehicle → separate structure (e.g. corporation) carries out arrangement
+- No separate vehicle → **joint operation**
+- With separate vehicle → examine legal form, contractual terms, other facts → JO or JV
+
+---
+
+## General, Audit, Hedging & Income Tax Splits
+
+### 158. Earnings per Share
+
+**Colour:** Black — IAS 33
+
+**IFRS ONLY — IAS 33**
+- **BASIC EPS = (net income − preferred dividends) / weighted average common shares**
+- **DILUTED EPS** → assumes dilutive potential shares (options, convertibles) were exercised/converted
+- Basic = actual performance; diluted = hypothetical worst-case per share
+
+### 159. Preferred Shares and EPS
+
+**Colour:** Black — IAS 33
+
+**PREFERRED DIVIDENDS IN EPS NUMERATOR**
+- **Cumulative** → deduct whether declared or not
+- **Non-cumulative** → deduct only if declared
+
+### 160. Forward Contracts
+
+**Colour:** Blue — IFRS 9 / IAS 21
+
+**MEASUREMENT**
+- Spot rate at inception; forward rate at each reporting date
+- **SELL foreign currency forward** → fixed CAD receivable, variable foreign payable
+- **BUY foreign currency forward** → fixed CAD payable, variable foreign receivable
+- Only the variable (foreign currency) side is updated to current forward rate
+
+### 161. Hedging
+
+**Colour:** Blue — IFRS 9
+
+**DEFINITIONS**
+- **HEDGED ITEM** → exposure being protected (e.g. FX receivable)
+- **HEDGING INSTRUMENT** → reduces/eliminates that exposure (forward contract, derivative, some non-derivatives)
+
+### 162. Audit Data Analytics (ADA)
+
+**Colour:** Fuchsia — CAS 315 / 500
+
+**DEFINITION**
+- Using data analytics on large data sets to find patterns, trends, unusual transactions
+- Helps identify risks and potential misstatements
+
+### 163. Computer-Assisted Audit Techniques (CAATs)
+
+**Colour:** Fuchsia — CAS 330 / 500
+
+**DEFINITION**
+- Using computers/technology to perform audit procedures instead of manual checking
+- Faster, more efficient testing, especially tests of controls and large populations
+
+### 164. Expenses Assertion — Cutoff
+
+**Colour:** Fuchsia — CAS 315
+
+**RISK DIRECTION**
+- Expenses → risk is **understatement** (management wants higher profit)
+- Key assertion → **cutoff / completeness**
+- Recording expenses in wrong period inflates current profit
+
+### 165. Repairs & Maintenance Assertions
+
+**Colour:** Fuchsia — CAS 315
+
+**CAPITALIZING R&M AS PPE**
+- Expensing vs capitalizing error → PPE **existence** concern (overstatement)
+- Amounts capitalized may not represent a real asset
+- Existence → tests overstatement direction
+
+### 166. Accrual Basis of Accounting
+
+**Colour:** Black — ASPE 1000 / IAS 1
+
+**SAME FOR IFRS AND ASPE**
+- Transactions recognized **when they occur**, regardless of cash paid/received
+- Cash basis (record only when cash moves) → NOT acceptable for general purpose FS
+
+### 167. Deductible Temporary Differences
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**PAY MORE TAX NOW, LESS LATER → DEFERRED TAX ASSET**
+| Item | Carrying amount vs tax base |
+|---|---|
+| Asset | Carrying amount **<** tax base |
+| Liability | Carrying amount **>** tax base |
+- Remember → **Deductible = Asset**
+- Examples → warranty accruals, lawsuit accruals, deferred revenue
+
+### 168. Taxable Temporary Differences
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**PAY LESS TAX NOW, MORE LATER → DEFERRED TAX LIABILITY**
+| Item | Carrying amount vs tax base |
+|---|---|
+| Asset | Carrying amount **>** tax base |
+| Liability | Carrying amount **<** tax base |
+- Remember → **Taxable = Liability**
+- Example → CCA faster than accounting depreciation
+
+### 169. DTA and DTL — Presentation
+
+**Colour:** Gray — IAS 12 / ASPE 3465
+
+**SAME FOR IFRS AND ASPE**
+- **DTA** (ASPE: future income tax asset) → pay more now, less later
+- **DTL** (ASPE: future income tax liability) → pay less now, more later
+- Both classified **non-current**
+- Never discounted; enacted/substantively enacted rates
+
+### 170. Lease — Lessor PV Calculation
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**CALCULATOR SETUP — SOLVE FOR PMT**
+- Rate → rate of return implicit in lease
+- N → lease term
+- FV → residual value, guaranteed and/or unguaranteed
+- PV → cost/fair value of leased asset (negative)
+- PMT → solve
+
+### 171. Lease — Lessor Initial Entry (Sales-Type)
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**MANUFACTURER/DEALER LESSOR AT COMMENCEMENT**
+- DR Lease receivable (PV of lease payments)
+- DR Cost of goods sold (carrying amount of asset)
+- DR Cash (payment received, if any)
+- CR Sales revenue (fair value of asset leased)
+- CR Inventory (carrying amount of asset)
+
+### 172. PV of Leased Asset Must Not Exceed Fair Value
+
+**Colour:** Indigo — IFRS 16 / ASPE 3065
+
+**CHECK**
+- Calculated PV > fair value of asset → rate is wrong
+- Recalculate implicit rate so PV = fair value
+
+### 173. Component of an Entity
+
+**Colour:** Orange — IFRS 5 / ASPE 3475
+
+**DEFINITION**
+- Operations and cash flows clearly distinguishable from rest of entity
+- Example → one hotel in a hotel chain
+- Disposal of a component that is a separate major line/geographic area → discontinued operation
+
+### 174. Remeasurement of Lease Liability
+
+**Colour:** Indigo — IFRS 16
+
+**IFRS ONLY**
+- Remeasure liability when future lease payments change
+- Examples → index/rate change, residual guarantee reassessment, option reassessment
+- Adjustment → generally against ROU asset
+- DR/CR ROU asset / CR/DR Lease liability

@@ -175,6 +175,26 @@ const THEMES_BY_COLOR: Record<string, ColorTheme> = {
     circleColor: '#52525b',
     badgeBg: 'rgba(156, 163, 175, 0.22)',
     badgeText: '#e4e4e7'
+  },
+  indigo: {
+    colourName: 'Indigo',
+    character: null,
+    characterName: null,
+    pastelBg: '#e0e7ff',
+    accent: '#818cf8',
+    circleColor: '#4338ca',
+    badgeBg: 'rgba(129, 140, 248, 0.22)',
+    badgeText: '#e0e7ff'
+  },
+  white: {
+    colourName: 'White',
+    character: null,
+    characterName: null,
+    pastelBg: '#cbd5e1',
+    accent: '#f8fafc',
+    circleColor: '#ffffff',
+    badgeBg: 'rgba(248, 250, 252, 0.2)',
+    badgeText: '#f8fafc'
   }
 };
 

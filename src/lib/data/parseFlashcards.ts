@@ -15,6 +15,7 @@ export type AnswerBlock =
   | { type: 'subheader'; title: string; note?: string }
   | { type: 'formula'; text: string }
   | { type: 'callout'; label?: string; text: string }
+  | { type: 'image'; alt: string; src: string }
   | { type: 'table'; headers: string[]; rows: string[][] }
   | { type: 'bullets'; items: BulletItem[] }
   | { type: 'ordered'; items: string[] }
@@ -125,6 +126,15 @@ export function parseAnswerBlocks(answer: string): AnswerBlock[] {
   while (i < lines.length) {
     const trimmed = lines[i].trim();
     if (!trimmed) {
+      i++;
+      continue;
+    }
+
+    const imgMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (imgMatch) {
+      const rawSrc = imgMatch[2].trim();
+      const src = rawSrc.startsWith('/') || rawSrc.startsWith('http') ? rawSrc : `/${rawSrc}`;
+      blocks.push({ type: 'image', alt: imgMatch[1].trim(), src });
       i++;
       continue;
     }
