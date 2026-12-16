@@ -1,8 +1,8 @@
-# CPA Core 1 — Flashcards (174 cards)
+# CPA Core 1 — Flashcards (195 cards incl. BONUS gap pack)
 
 <!--
 FORMAT — how to parse this file:
-- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–174) within each chapter.
+- H1 = file title. H2 (## ...) = chapter; cards stay in id order (1–195) within each chapter.
 - H3 (### <id>. <Title>) = one card. The line directly under it is "**Colour:** <colour> — <standard>".
 - Body lines: "**SUB-HEADER**" on its own line opens a labelled section; "- " = one idea per line;
   "1. " = an ordered step; "| ... |" = a comparison table; "→" = a decision flow or cause→effect.
@@ -2136,3 +2136,216 @@ FORMAT — how to parse this file:
 - Examples → index/rate change, residual guarantee reassessment, option reassessment
 - Adjustment → generally against ROU asset
 - DR/CR ROU asset / CR/DR Lease liability
+
+---
+
+## BONUS Gap Pack — Finance, Consolidations, Cash Flow, Tax Basics, Assurance
+
+> Bonus cards added 2026-12-15 to cover exam areas Allyssa had not written cards for. Not part of her original sets.
+
+### 175. BONUS — Control and Consolidation
+
+**Colour:** White — IFRS 10 / ASPE 1601
+
+**CONTROL = ALL THREE**
+1. Power over investee
+2. Exposure/rights to variable returns
+3. Ability to use power to affect returns
+- Majority shares NOT required; power can exist below 50%
+- Control → consolidate 100% of assets, liabilities, revenue, expenses
+
+### 176. BONUS — Non-Controlling Interest (NCI)
+
+**Colour:** White — IFRS 10 / ASPE 1601
+
+**PRESENTATION**
+- Consolidate 100% even if parent owns less than 100%
+- NCI → separate component of equity
+- Share of profit/loss → allocated to NCI in income statement
+
+### 177. BONUS — Intercompany Eliminations
+
+**Colour:** White — IFRS 10 / ASPE 1601
+
+**ELIMINATE IN FULL**
+- Intercompany balances, sales/purchases, loans, dividends
+- Unrealized profit in ending inventory/assets → eliminate
+- DR Sales / CR Cost of sales; DR Cost of sales / CR Inventory (unrealized portion)
+
+### 178. BONUS — Goodwill on Acquisition
+
+**Colour:** White — IFRS 3 / ASPE 1582
+
+**FORMULA**
+**Goodwill = consideration transferred + NCI − fair value of identifiable net assets acquired**
+- Never amortized, either framework
+- IFRS → CGU, annual impairment test; ASPE → reporting unit, indicator test
+
+### 179. BONUS — Cash Flow Statement Structure
+
+**Colour:** Black — IAS 7 / ASPE 1540
+
+**THREE SECTIONS**
+- **OPERATING** → principal revenue-producing activities
+- **INVESTING** → long-term assets and investments
+- **FINANCING** → equity and borrowings
+- Non-cash investing/financing → exclude from statement, disclose elsewhere
+
+### 180. BONUS — Operating Cash Flow, Indirect Method
+
+**Colour:** Black — IAS 7 / ASPE 1540
+
+**START: NET INCOME, THEN ADJUST**
+- + depreciation, impairment, losses on disposal
+- − gains on disposal
+- − increase in receivables/inventory; + decrease
+- + increase in payables; − decrease
+- = cash from operations before interest/tax presentation choices
+
+### 181. BONUS — Interest and Dividends Classification
+
+**Colour:** Black — IAS 7 / ASPE 1540
+
+**IFRS — POLICY CHOICE, APPLY CONSISTENTLY**
+- Interest paid → operating or financing
+- Interest/dividends received → operating or investing
+- Dividends paid → operating or financing
+**ASPE**
+- Interest paid/received and dividends received → operating; dividends paid → financing
+
+### 182. BONUS — Liquidity Ratios
+
+**Colour:** Black — Finance
+
+**FORMULAS**
+**Current ratio = current assets / current liabilities**
+**Quick ratio = (cash + receivables + short-term investments) / current liabilities**
+**Working capital = current assets − current liabilities**
+- Higher liquidity → easier to meet short-term obligations; too high may mean idle assets
+
+### 183. BONUS — Profitability and Leverage Ratios
+
+**Colour:** Black — Finance
+
+**FORMULAS**
+**Gross margin % = gross profit / revenue**
+**ROE = net income / average equity**
+**ROA = net income / average total assets**
+**Debt-to-equity = total liabilities / total equity**
+**Interest coverage = EBIT / interest expense**
+
+### 184. BONUS — Working Capital Cycle
+
+**Colour:** Black — Finance
+
+**FORMULA**
+**Cash conversion cycle = days inventory + days receivables − days payables**
+- Shorter cycle → cash tied up for less time
+- Stretching payables helps cash but can harm supplier relationships
+
+### 185. BONUS — NPV and IRR
+
+**Colour:** Black — Finance
+
+**CAPITAL BUDGETING**
+**NPV = PV of future cash flows − initial investment**
+- NPV > 0 → accept; NPV < 0 → reject
+- **IRR** → discount rate where NPV = 0
+- IRR > cost of capital → accept
+
+### 186. BONUS — Cost of Capital (WACC)
+
+**Colour:** Black — Finance
+
+**FORMULA**
+**WACC = (weight of debt × after-tax cost of debt) + (weight of equity × cost of equity)**
+- Interest tax shield → after-tax cost of debt = rate × (1 − tax rate)
+- WACC is the hurdle/discount rate for projects of similar risk
+
+### 187. BONUS — Small Business Deduction
+
+**Colour:** Gray — Canadian tax
+
+**CANADIAN TAX LAW — OUTSIDE HANDBOOK**
+- CCPC active business income → federal small business deduction
+- Federal rate on eligible income → 9% (general rate 15%)
+- Business limit → $500,000, ground down by taxable capital and passive income rules
+
+### 188. BONUS — GST/HST Basics
+
+**Colour:** Gray — Canadian tax
+
+**CANADIAN TAX LAW — OUTSIDE HANDBOOK**
+- GST 5% federal; HST combines federal + provincial in participating provinces
+- **ITC** → input tax credits recover GST/HST paid on business inputs
+**Net tax = GST/HST collected − ITCs**
+- Zero-rated (0%, ITCs allowed) ≠ exempt (no tax charged, no ITCs)
+
+### 189. BONUS — Personal Tax Order
+
+**Colour:** Gray — Canadian tax
+
+**CANADIAN TAX LAW — OUTSIDE HANDBOOK**
+1. Total income (employment, business, property, capital gains)
+2. − Division B deductions → net income
+3. − Division C deductions → taxable income
+4. Tax payable → progressive brackets, minus non-refundable credits
+- Capital gains inclusion → 50% generally
+
+### 190. BONUS — CCA Basics
+
+**Colour:** Gray — Canadian tax
+
+**CANADIAN TAX LAW — OUTSIDE HANDBOOK**
+- CCA = tax depreciation, by class, declining balance for most classes
+- Half-year rule → generally half CCA in acquisition year
+- Recapture → proceeds exceed UCC pool, added to income
+- Terminal loss → pool remains with no assets left, deducted
+
+### 191. BONUS — Audit Risk Model
+
+**Colour:** Fuchsia — CAS 315
+
+**FORMULA**
+**Audit risk = inherent risk × control risk × detection risk**
+- Inherent + control = risk of material misstatement (assessed, not controlled)
+- Higher RMM → lower acceptable detection risk → more persuasive evidence
+
+### 192. BONUS — Materiality in Practice
+
+**Colour:** Fuchsia — CAS 320
+
+**JUDGMENT, NOT FORMULA**
+- Benchmarks → profit before tax, revenue, total assets, equity
+- Performance materiality → set below materiality to allow for undetected misstatements
+- Reassess if facts change during audit
+
+### 193. BONUS — Professional Ethics and Independence
+
+**Colour:** Fuchsia — CAS 200
+
+**FUNDAMENTAL PRINCIPLES**
+- Integrity, objectivity, professional competence and due care
+- Confidentiality, professional behaviour
+- Independence → in fact AND in appearance
+- Threats → self-interest, self-review, advocacy, familiarity, intimidation
+
+### 194. BONUS — Accounting Policies, Estimates and Errors
+
+**Colour:** Black — IAS 8 / ASPE 1506
+
+**DECISION FLOW**
+- **Policy change** → retrospective, restate comparatives
+- **Estimate change** → prospective, current/future periods only
+- **Prior period error** → retrospective restatement
+- Trap → calling an error an estimate change to avoid restating
+
+### 195. BONUS — Financial Statement Presentation
+
+**Colour:** Black — IAS 1 / ASPE 1400
+
+**SAME IDEA BOTH FRAMEWORKS**
+- Going concern basis unless liquidation intended/required
+- Accrual basis, materiality and aggregation, offsetting only when permitted
+- Consistency of presentation period to period
+- Comparative information required

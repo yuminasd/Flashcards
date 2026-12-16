@@ -11,5 +11,6 @@ export interface Flashcard {
   standard: string;
   question: string;
   answer: string;
+  isBonus: boolean;
 }
 

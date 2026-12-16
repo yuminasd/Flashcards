@@ -21,7 +21,8 @@
     ChevronRight,
     RotateCcw,
     RotateCw,
-    Shuffle
+    Shuffle,
+    Sparkles
   } from 'lucide-svelte';
 
   type DeckPhase = 'idle' | 'transition-flip' | 'flip' | 'transition-left' | 'transition-right';
@@ -549,13 +550,21 @@
                     class="flex min-w-0 flex-1 items-center gap-2.5 px-2.5 py-2 text-left transition-colors hover:bg-white/[0.05]"
                   >
                     <div
-                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10 text-[10px] font-bold text-white ring-1 ring-white/20"
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ring-1 {chapter.startsWith(
+                        'BONUS'
+                      )
+                        ? 'bg-amber-400/20 text-amber-300 ring-amber-400/40'
+                        : 'bg-white/10 text-white ring-white/20'}"
                     >
-                      Mix
+                      {#if chapter.startsWith('BONUS')}
+                        <Sparkles class="h-4 w-4" />
+                      {:else}
+                        Mix
+                      {/if}
                     </div>
                     <div class="min-w-0 flex-1">
                       <div class="flex items-center gap-1.5 text-xs font-bold text-white">
-                        <span>Mixed Topics</span>
+                        <span>{chapter.startsWith('BONUS') ? 'BONUS Gap Pack' : 'Mixed Topics'}</span>
                         <span class="ml-auto shrink-0 text-[10px] font-semibold text-white/55">
                           {chapterUnderstood}/{chapterCards.length}
                         </span>
@@ -590,6 +599,13 @@
                           : 'text-white/80 hover:bg-white/10'}"
                       >
                         <span class="w-6 shrink-0 text-[11px] font-bold text-white/45">#{c.id}</span>
+                        {#if c.isBonus}
+                          <span
+                            class="shrink-0 rounded bg-amber-400/20 px-1.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-amber-300"
+                          >
+                            Bonus
+                          </span>
+                        {/if}
                         <span class="min-w-0 flex-1 truncate">{c.question}</span>
                         {#if r === 'understood'}
                           <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#10b981]/20 text-[#34d399]" title="Understood">
@@ -679,20 +695,32 @@
       <!-- Dark Content Area below Character Card -->
       {#if phase === 'idle'}
         <div class="flex flex-1 flex-col items-center justify-center px-5 py-3 text-center">
-          {#if currentRating === 'understood'}
-            <span
-              class="mb-1.5 inline-flex items-center gap-1 rounded-full bg-[#10b981]/20 px-2.5 py-0.5 text-[11px] font-bold text-emerald-300"
-            >
-              <Check class="h-3 w-3" />
-              Understood
-            </span>
-          {:else if currentRating === 'review'}
-            <span
-              class="mb-1.5 inline-flex items-center gap-1 rounded-full bg-amber-500/20 px-2.5 py-0.5 text-[11px] font-bold text-amber-300"
-            >
-              <RotateCw class="h-3 w-3" />
-              Need Review
-            </span>
+          {#if currentCard.isBonus || currentRating}
+            <div class="mb-1.5 flex flex-wrap items-center justify-center gap-1.5">
+              {#if currentCard.isBonus}
+                <span
+                  class="inline-flex items-center gap-1 rounded-full border border-amber-400/40 bg-amber-400/20 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-300"
+                >
+                  <Sparkles class="h-3 w-3" />
+                  Bonus
+                </span>
+              {/if}
+              {#if currentRating === 'understood'}
+                <span
+                  class="inline-flex items-center gap-1 rounded-full bg-[#10b981]/20 px-2.5 py-0.5 text-[11px] font-bold text-emerald-300"
+                >
+                  <Check class="h-3 w-3" />
+                  Understood
+                </span>
+              {:else if currentRating === 'review'}
+                <span
+                  class="inline-flex items-center gap-1 rounded-full bg-amber-500/20 px-2.5 py-0.5 text-[11px] font-bold text-amber-300"
+                >
+                  <RotateCw class="h-3 w-3" />
+                  Need Review
+                </span>
+              {/if}
+            </div>
           {/if}
           <button
             type="button"
@@ -712,12 +740,22 @@
           bind:this={answerScrollEl}
           class="flex min-h-0 flex-1 flex-col items-center overflow-y-auto overscroll-contain px-5 pb-5 pt-4 text-center"
         >
-          <span
-            class="mb-1 inline-block shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-wide"
-            style="background-color: {theme.badgeBg}; color: {theme.badgeText}"
-          >
-            {currentCard.chapter}
-          </span>
+          <div class="mb-1.5 flex flex-wrap items-center justify-center gap-1.5 shrink-0">
+            {#if currentCard.isBonus}
+              <span
+                class="inline-flex items-center gap-1 rounded-full border border-amber-400/40 bg-amber-400/20 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-300"
+              >
+                <Sparkles class="h-3 w-3" />
+                Bonus
+              </span>
+            {/if}
+            <span
+              class="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-wide"
+              style="background-color: {theme.badgeBg}; color: {theme.badgeText}"
+            >
+              {currentCard.chapter}
+            </span>
+          </div>
           <h2
             class="font-display mb-3 shrink-0 text-[clamp(1.2rem,5.2vw,1.65rem)] leading-tight text-white"
           >

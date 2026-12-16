@@ -37,6 +37,7 @@ export function parseFlashcardsMarkdown(md: string): ParsedFlashcardsData {
     colour: string;
     standard: string;
     page: string;
+    isBonus: boolean;
     bodyLines: string[];
   } | null = null;
 
@@ -49,7 +50,8 @@ export function parseFlashcardsMarkdown(md: string): ParsedFlashcardsData {
       colour: currentCard.colour,
       standard: currentCard.standard,
       question: currentCard.question,
-      answer: currentCard.bodyLines.join('\n').trim()
+      answer: currentCard.bodyLines.join('\n').trim(),
+      isBonus: currentCard.isBonus
     });
     currentCard = null;
   };
@@ -86,13 +88,18 @@ export function parseFlashcardsMarkdown(md: string): ParsedFlashcardsData {
     const h3 = trimmed.match(/^###\s+(\d+)\.\s+(.+)$/);
     if (h3) {
       flushCard();
+      const rawTitle = h3[2].trim();
+      const bonusMatch = rawTitle.match(/^BONUS\s*[—–-]\s*(.+)$/i);
+      const isBonus = Boolean(bonusMatch) || /^BONUS\b/i.test(currentSection);
+      const question = bonusMatch ? bonusMatch[1].trim() : rawTitle;
       currentCard = {
         id: Number(h3[1]),
         chapter: currentSection,
-        question: h3[2].trim(),
+        question,
         colour: '',
         standard: '',
         page: '',
+        isBonus,
         bodyLines: []
       };
       continue;
